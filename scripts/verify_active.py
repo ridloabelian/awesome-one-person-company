@@ -123,7 +123,7 @@ def build_readme_en(
         "```mermaid",
         "flowchart TD",
         '    subgraph S1["1. Upstream: Market Intel & Stealth Scraping"]',
-        '        A1["Agent-Reach / last30days / MediaCrawler"] --> A2["Browser-Use / Firecrawl / Lightpanda"]',
+        '        A1["Agent-Reach / last30days / Douyin-TikTok API"] --> A2["Browser-Use / Firecrawl / Lightpanda"]',
         '        A2 --> A3["Google Maps Scraper / FB Ads MCP / changedetection.io"]',
         "    end",
         "",
@@ -143,18 +143,18 @@ def build_readme_en(
         "    end",
         "",
         '    subgraph S5["5. Content Factory & Programmatic Video"]',
-        '        E1["HyperFrames / Remotion / Video-Use"] --> E2["MoneyPrinterTurbo / OpenMontage / ComfyUI"]',
+        '        E1["HyperFrames / Remotion / OpenMotion"] --> E2["MoneyPrinterTurbo / OpenMontage / ComfyUI"]',
         '        E2 --> E3["Recordly / Concat + VoiceStudio / PyVideoTrans"]',
         "    end",
         "",
         '    subgraph S6["6. Go-To-Market, Attribution & WhatsApp CRM"]',
-        '        F1["Ghost + Open-SEO + GEO-SEO + Dub.link"] --> F2["Postiz + Listmonk + Dittofeed (Drip)"]',
+        '        F1["Ghost + Open-SEO + GEO-SEO + Dub.link"] --> F2["Postiz + Listmonk + Plunk / Mautic"]',
         '        F2 --> F3["Twenty CRM + WAHA / DeskcommCRM + httpSMS"]',
         "    end",
         "",
         '    subgraph S7["7. Downstream: PaaS, Security, Billing & Bookkeeping"]',
         '        G1["Coolify / Dokploy ($5 VPS) + Beszel + n8n"] --> G2["Strix / PentAGI / SkillSpector (Security)"]',
-        '        G2 --> G3["Polar / Lago / PayListen + Akaunting / Wallos + Umami"]',
+        '        G2 --> G3["Polar / Lago / QRIS Hook + Akaunting / Wallos + Umami"]',
         "    end",
         "",
         "    S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7",
@@ -220,13 +220,13 @@ def build_readme_en(
             "Don't fall into over-engineering paralysis. Run your entire One-Person Company on **1 Hetzner / DigitalOcean VPS ($5–$8/mo)** using this battle-tested combination (ready-to-deploy template in [`stacks/lean-solopreneur-vps/`](./stacks/lean-solopreneur-vps/)):",
             "",
             "1. **Control Plane, PaaS & Monitoring:** `coollabsio/coolify` or `Dokploy/dokploy` + `henrygd/beszel` + `louislam/uptime-kuma`",
-            "2. **Sovereign Team & Agent Relay:** `block/buzz` (`buzz.xyz` Nostr workspace + Git forge) + `kortix-ai/suna`",
+            "2. **Sovereign Team & Agent Relay:** `block/buzz` (`buzz.xyz` Nostr workspace + Git forge) + `kortix-ai/CompanyOS`",
             "3. **Product Core & Auth:** `wasp-lang/open-saas` + `better-auth/better-auth` + `supabase/supabase` or `trailbaseio/trailbase` (1-binary Rust/SQLite)",
             "4. **AI Workforce & Cost Guard:** `anthropics/claude-code` + `garrytan/gstack` + `DietrichGebert/ponytail` + `JuliusBrussee/caveman` + `cheaper-inference/OmniRoute` + `upstash/context7`",
             "5. **Anti-Slop Design Layer:** `Leonxlnx/taste-skill` + `pbakaus/impeccable` + `nextlevelbuilder/ui-ux-pro-max-skill` + `onlook-dev/onlook`",
             "6. **Back-Office Automation:** `n8n-io/n8n` + `czlonkowski/n8n-mcp` + `binwiederhier/ntfy`",
-            "7. **Growth, Attribution & WhatsApp CRM:** `gitroomhq/postiz-app` + `dubinc/dub.link` + `knadh/listmonk` + `dittofeed/dittofeed` + `devlikeapro/waha`",
-            "8. **Billing, Bookkeeping & Analytics:** `polarsource/polar` / `getlago/lago` / `fajarseptiansyah/PayListen` + `akaunting/akaunting` + `ellite/Wallos` + `umami-software/umami`",
+            "7. **Growth, Attribution & WhatsApp CRM:** `gitroomhq/postiz-app` + `dubinc/dub.link` + `knadh/listmonk` + `useplunk/plunk` + `devlikeapro/waha`",
+            "8. **Billing, Bookkeeping & Analytics:** `polarsource/polar` / `getlago/lago` / `suriyadi15/qrishook` / `ardianryan/qbiz-qrisdinamis` + `akaunting/akaunting` + `ellite/Wallos` + `umami-software/umami`",
             "",
             "---",
             "",
@@ -347,13 +347,13 @@ def build_readme_id(
             "Jangan terjebak *over-engineering*. Jalankan seluruh operasional *One-Person Company* di **1 VPS Hetzner / DigitalOcean ($5–$8/bulan)** menggunakan kombinasi ini (file `docker-compose.yml` tersedia di [`stacks/lean-solopreneur-vps/`](./stacks/lean-solopreneur-vps/)):",
             "",
             "1. **Deployment, PaaS & Monitoring:** `coollabsio/coolify` atau `Dokploy/dokploy` + `henrygd/beszel` + `louislam/uptime-kuma`",
-            "2. **Workspace Kolaborasi Manusia & Agen:** `block/buzz` (`buzz.xyz` Nostr relay + Git forge) + `kortix-ai/suna`",
+            "2. **Workspace Kolaborasi Manusia & Agen:** `block/buzz` (`buzz.xyz` Nostr relay + Git forge) + `kortix-ai/CompanyOS`",
             "3. **Pondasi Produk & Auth:** `wasp-lang/open-saas` + `better-auth/better-auth` + `supabase/supabase` atau `trailbaseio/trailbase` (1-binary pengganti PocketBase)",
             "4. **Tim AI & Penghemat Token:** `garrytan/gstack` + `DietrichGebert/ponytail` + `JuliusBrussee/caveman` + `cheaper-inference/OmniRoute` + `upstash/context7`",
             "5. **Penangkal Desain AI Generik:** `Leonxlnx/taste-skill` + `pbakaus/impeccable` + `nextlevelbuilder/ui-ux-pro-max-skill` + `onlook-dev/onlook`",
             "6. **Otomasi Back-Office & Notifikasi:** `n8n-io/n8n` + `czlonkowski/n8n-mcp` + `binwiederhier/ntfy`",
-            "7. **Distribusi, Atribusi & CRM WhatsApp:** `gitroomhq/postiz-app` + `dubinc/dub.link` + `knadh/listmonk` + `dittofeed/dittofeed` + `devlikeapro/waha` / `melgarafael/DeskcommCRM`",
-            "8. **Pembayaran, Pembukuan & Analitik:** `polarsource/polar` / `getlago/lago` / `fajarseptiansyah/PayListen` (QRIS) + `akaunting/akaunting` + `ellite/Wallos` + `umami-software/umami`",
+            "7. **Distribusi, Atribusi & CRM WhatsApp:** `gitroomhq/postiz-app` + `dubinc/dub.link` + `knadh/listmonk` + `useplunk/plunk` + `devlikeapro/waha` / `melgarafael/DeskcommCRM`",
+            "8. **Pembayaran, Pembukuan & Analitik:** `polarsource/polar` / `getlago/lago` / `suriyadi15/qrishook` / `ardianryan/qbiz-qrisdinamis` (QRIS) + `akaunting/akaunting` + `ellite/Wallos` + `umami-software/umami`",
             "",
             "---",
             "",
@@ -384,6 +384,14 @@ def build_readme_id(
     return "\n".join(lines)
 
 
+def format_replacements(replacement_str: str) -> str:
+    """Format comma-separated repo slugs into clickable GitHub markdown links."""
+    repos = [r.strip() for r in replacement_str.split(",") if r.strip()]
+    if not repos:
+        return "—"
+    return ", ".join(f"[{r}](https://github.com/{r})" for r in repos)
+
+
 def build_graveyard_md(graveyard: list[dict], verified_date: str, cutoff_date: str) -> str:
     lines = [
         "# 🪦 Stale Repository Graveyard (>30 Days Inactive)",
@@ -392,13 +400,14 @@ def build_graveyard_md(graveyard: list[dict], verified_date: str, cutoff_date: s
         "",
         "Any repository in [`data/repos.json`](./data/repos.json) whose `pushedAt` timestamp is older than 30 days—or that has been archived by its maintainer—is automatically removed from the main playbook and logged here.",
         "",
-        "| Repository | Category | Stars | Last Push | Reason |",
-        "| :--- | :--- | :---: | :---: | :--- |",
+        "| Repository | Category | Stars | Last Push | Reason | Active Replacement |",
+        "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
     for g in graveyard:
         reason = "Archived" if g.get("isArchived") else f"No push since {g['pushedAt'][:10]} (>30 days)"
+        repl = format_replacements(g.get("replacement", ""))
         lines.append(
-            f"| **[{g['nameWithOwner']}]({g['url']})** | {g['category_en']} | ⭐ {format_stars(g['stargazerCount'])} | `{g['pushedAt'][:10]}` | 🔴 {reason} |"
+            f"| **[{g['nameWithOwner']}]({g['url']})** | {g['category_en']} | ⭐ {format_stars(g['stargazerCount'])} | `{g['pushedAt'][:10]}` | 🔴 {reason} | {repl} |"
         )
     lines.append("")
     return "\n".join(lines)

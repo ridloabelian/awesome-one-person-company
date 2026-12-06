@@ -58,7 +58,7 @@
           "why_id": "Browser anti-deteksi berbasis Firefox dengan rotasi fingerprint untuk otomatisasi web dan scraping tanpa blokir."
         },
         {
-          "repo": "feder-cr/invisible_playwright",
+          "repo": "oss-invisible/playwright",
           "role_en": "Zero-Captcha Playwright",
           "role_id": "Playwright Bebas Captcha",
           "why_en": "Undetected Playwright automation running stealth headless Firefox so anti-bot systems never trigger captchas.",
@@ -118,7 +118,8 @@
           "role_en": "Social Video & Comment Crawler",
           "role_id": "Scraper Konten & Komentar Sosmed Viral",
           "why_en": "Crawls posts, videos, and user comments across TikTok/Douyin, Xiaohongshu, Bilibili, and Weibo to mine viral hooks and customer pain points.",
-          "why_id": "Mengekstrak postingan, video, dan ribuan komentar pengguna di TikTok/Douyin, Xiaohongshu, dan Bilibili untuk mencari pain point pasar."
+          "why_id": "Mengekstrak postingan, video, dan ribuan komentar pengguna di TikTok/Douyin, Xiaohongshu, dan Bilibili untuk mencari pain point pasar.",
+          "replacement": "Evil0ctal/Douyin_TikTok_Download_API, Panniantong/Agent-Reach"
         },
         {
           "repo": "lightpanda-io/browser",
@@ -168,6 +169,34 @@
           "role_id": "MCP Pengintip Iklan Kompetitor (Meta Ads)",
           "why_en": "MCP server that queries the Facebook/Meta Ad Library so your AI agent can analyze competitor ad creatives, copy, and funnels.",
           "why_id": "Server MCP untuk membedah iklan kompetitor yang sedang aktif di Facebook/Instagram Ad Library langsung dari Claude atau Cursor."
+        },
+        {
+          "repo": "Evil0ctal/Douyin_TikTok_Download_API",
+          "role_en": "Self-Hosted TikTok/Douyin Data API + MCP",
+          "role_id": "API Scraping TikTok/Douyin Mandiri + MCP",
+          "why_en": "Active replacement for archived MediaCrawler: self-hosted Docker API for scraping TikTok/Douyin posts, authors, comments, and watermark-free videos with native MCP and offline transcription.",
+          "why_id": "Pengganti aktif MediaCrawler (yang diarsipkan): API Docker mandiri untuk scraping konten, komentar, dan video TikTok/Douyin tanpa watermark lengkap dengan dukungan MCP dan transkripsi offline."
+        },
+        {
+          "repo": "vercel-labs/agent-browser",
+          "role_en": "Rust Browser Automation CLI for Agents",
+          "role_id": "CLI Otomatisasi Browser Rust untuk Agen AI",
+          "why_en": "Fast, lightweight Rust browser automation CLI built by Vercel Labs so AI agents can inspect pages, click flows, and extract live competitor data from the terminal.",
+          "why_id": "CLI otomatisasi browser berbasis Rust yang cepat dan ringan dari Vercel Labs agar agen AI dapat menavigasi situs dan mengekstrak data kompetitor langsung dari terminal."
+        },
+        {
+          "repo": "jackwener/OpenCLI",
+          "role_en": "Any-Website-to-CLI Browser Bridge",
+          "role_id": "Konverter Website Apa Pun ke CLI Agen",
+          "why_en": "Turns any website into a structured CLI and lets AI agents reuse your logged-in browser sessions for rapid market intelligence and automated research.",
+          "why_id": "Mengubah website apa pun menjadi CLI terstruktur dan memanfaatkan sesi browser yang sudah login agar agen AI bisa melakukan riset pasar dengan cepat."
+        },
+        {
+          "repo": "meka-im/google-trends-for-agent",
+          "role_en": "Google Trends CLI & MCP (MIT)",
+          "role_id": "CLI & MCP Google Trends Terkalibrasi",
+          "why_en": "Open-source pytrends replacement over CLI and MCP delivering calibrated daily search volume so coding agents validate market demand before you build.",
+          "why_id": "Pengganti open-source pytrends via CLI dan MCP yang menyajikan volume pencarian harian terkalibrasi agar agen AI bisa memvalidasi permintaan pasar sebelum produk dibuat."
         }
       ]
     },
@@ -288,7 +317,8 @@
           "role_en": "Terminal Pair Programmer",
           "role_id": "AI Pair Programmer di Terminal",
           "why_en": "Classic terminal AI pair programming tool.",
-          "why_id": "Alat AI pair programming klasik di terminal."
+          "why_id": "Alat AI pair programming klasik di terminal.",
+          "replacement": "anomalyco/opencode, anthropics/claude-code, openai/codex"
         },
         {
           "repo": "deepseek-ai/deepseek-harness",
@@ -365,7 +395,8 @@
           "role_en": "24/7 Multi-CLI Cowork Desktop",
           "role_id": "Aplikasi Desktop Cowork 20+ Agen CLI",
           "why_en": "Open-source 24/7 Cowork app that unifies OpenClaw, Hermes, Claude Code, Codex, OpenCode, and 20+ CLI agents into one visual team.",
-          "why_id": "Aplikasi cowork 24/7 yang menyatukan OpenClaw, Hermes, Claude Code, Codex, dan 20+ agen CLI ke dalam satu antarmuka tim."
+          "why_id": "Aplikasi cowork 24/7 yang menyatukan OpenClaw, Hermes, Claude Code, Codex, dan 20+ agen CLI ke dalam satu antarmuka tim.",
+          "replacement": "NanmiCoder/cc-haha, stablyai/orca, anywhere-labs/dsh-desktop"
         },
         {
           "repo": "different-ai/openwork",
@@ -382,11 +413,46 @@
           "why_id": "Pantau, arahkan, dan beri persetujuan ke banyak agen coding sekaligus langsung dari layar HP maupun desktop."
         },
         {
-          "repo": "kortix-ai/suna",
+          "repo": "kortix-ai/CompanyOS",
           "role_en": "Open-Source CompanyOS",
           "role_id": "Sistem Operasi Perusahaan Otonom (CompanyOS)",
           "why_en": "Kortix CompanyOS: open-source operating system to run your company as code with multiplayer AI agents and sovereign browser/terminal sandboxes.",
           "why_id": "Sistem operasi open-source untuk menjalankan 'Company-as-Code' dengan agen AI multiplayer yang memiliki komputer dan browser sandbox sendiri."
+        },
+        {
+          "repo": "NanmiCoder/cc-haha",
+          "role_en": "Multi-Agent Desktop & Mobile Workbench",
+          "role_id": "Workbench Desktop & Mobile Multi-Agen",
+          "why_en": "Active replacement for stale AionUi: local-first cross-platform workbench for Claude Code & Antigravity CLI with Git worktrees, visual diffs, browser preview, multi-model switching, and H5/mobile remote control.",
+          "why_id": "Pengganti aktif AionUi: ruang kerja lintas platform local-first untuk Claude Code & Antigravity CLI dengan Git worktree, review diff, pratinjau browser, multi-model, dan kontrol jarak jauh dari HP."
+        },
+        {
+          "repo": "anywhere-labs/dsh-desktop",
+          "role_en": "Plugin-First DeepSeek Harness Desktop",
+          "role_id": "Aplikasi Desktop Plugin DeepSeek Harness",
+          "why_en": "Modern Windows/macOS/Linux desktop client for the DeepSeek Harness ecosystem where workflows, tools, and UI views are composable plugins.",
+          "why_id": "Klien desktop modern lintas OS untuk ekosistem DeepSeek Harness di mana alur kerja, tool, dan tampilan antarmuka bersifat modular berbasis plugin."
+        },
+        {
+          "repo": "ccch1mneyyy/dsh-Go",
+          "role_en": "Pocket Mobile Agent & Remote PC Controller",
+          "role_id": "Agen AI Saku di HP & Remote Control PC",
+          "why_en": "Runs DeepSeek Harness natively on your phone while letting you remotely steer, approve, and monitor autonomous agents running on your workstation.",
+          "why_id": "Menjalankan DeepSeek Harness langsung di ponsel sekaligus mengendalikan dan memantau agen otonom yang berjalan di komputermu dari mana saja."
+        },
+        {
+          "repo": "zeroclaw-labs/zeroclaw",
+          "role_en": "Ultra-Fast Rust Personal Agent Runtime",
+          "role_id": "Runtime Agen Personal Super Ringan (Rust)",
+          "why_en": "Small, blazing-fast Rust infrastructure for deploying always-on autonomous personal assistants on any OS or budget VPS with swappable LLM providers.",
+          "why_id": "Infrastruktur agen personal otonom berbasis Rust yang sangat cepat dan hemat memori, siap di-deploy di OS atau VPS murah mana pun dengan provider LLM fleksibel."
+        },
+        {
+          "repo": "milind-soni/OpenMausBot",
+          "role_en": "VM-Sandboxed Autonomous Bot Runtime",
+          "role_id": "Runtime Agen Otonom dengan VM Sandbox",
+          "why_en": "Open-source autonomous agent runtime that provisions a dedicated virtual machine so bots can safely browse, run scripts, and complete multi-step ops independently.",
+          "why_id": "Runtime agen otonom open-source yang menyediakan mesin virtual (VM) khusus agar bot bisa menjelajah web, menjalankan skrip, dan menuntaskan tugas operasional secara aman."
         }
       ]
     },
@@ -416,7 +482,8 @@
           "role_en": "Next.js + Stripe Starter",
           "role_id": "Starter Resmi Next.js",
           "why_en": "Official Next.js Postgres + Stripe starter template.",
-          "why_id": "Template starter resmi dari Next.js dengan Postgres dan Stripe."
+          "why_id": "Template starter resmi dari Next.js dengan Postgres dan Stripe.",
+          "replacement": "wasp-lang/open-saas, ixartz/SaaS-Boilerplate"
         },
         {
           "repo": "shadcn-ui/ui",
@@ -500,7 +567,8 @@
           "role_en": "1-File Realtime Backend",
           "role_id": "Backend Lengkap dalam 1 File Binary",
           "why_en": "Embedded SQLite database, Auth, File Storage, Realtime subscriptions, and Admin Dashboard in a single Go binary.",
-          "why_id": "Database SQLite, Auth, File Storage, Realtime API, dan Admin Dashboard dalam 1 file binary Go yang super hemat RAM."
+          "why_id": "Database SQLite, Auth, File Storage, Realtime API, dan Admin Dashboard dalam 1 file binary Go yang super hemat RAM.",
+          "replacement": "trailbaseio/trailbase, supabase/supabase"
         },
         {
           "repo": "supabase/supabase",
@@ -641,6 +709,34 @@
           "role_id": "Backend 1-File Binary Rust + SQLite (Pengganti PocketBase)",
           "why_en": "Active replacement for archived PocketBase: sub-millisecond single-executable Rust + SQLite + Wasmtime backend with type-safe APIs, Auth, Admin UI, and native MCP.",
           "why_id": "Pengganti aktif PocketBase (yang telah diarsipkan): backend 1-file binary berbasis Rust + SQLite dengan performa sub-milidetik, Auth, Admin UI, dan dukungan MCP bawaan."
+        },
+        {
+          "repo": "VoltAgent/awesome-design-md",
+          "role_en": "Brand-Grade DESIGN.md Blueprint Library",
+          "role_id": "Pustaka Blueprint DESIGN.md Kelas Brand",
+          "why_en": "Curated collection of structured DESIGN.md specifications analyzed from top brand design systems—drop one into your repo so AI coding agents ship cohesive, anti-slop UIs.",
+          "why_id": "Koleksi terkurasi file DESIGN.md hasil bedah sistem desain brand ternama—cukup masukkan ke repo agar agen coding menghasilkan UI yang konsisten dan bebas kesan generik."
+        },
+        {
+          "repo": "colbymchenry/codegraph",
+          "role_en": "Auto-Syncing Code Knowledge Graph MCP",
+          "role_id": "Graf Pengetahuan Kode Auto-Sync (MCP)",
+          "why_en": "Pre-indexed codebase knowledge graph that auto-updates on file changes across Claude Code, Codex, Gemini, Cursor, OpenCode, and Antigravity for faster, cheaper navigation.",
+          "why_id": "Knowledge graph codebase terindeks yang otomatis tersinkronisasi setiap ada perubahan file untuk Claude Code, Codex, Gemini, Cursor, OpenCode, dan Antigravity."
+        },
+        {
+          "repo": "heydamir/unslop",
+          "role_en": "Vibe-Coded UI Polish Skill",
+          "role_id": "Skill Pemoles UI Hasil Vibe-Coding",
+          "why_en": "Focused Claude skill that audits and transforms generic AI-looking vibecoded frontends into crisp, intentionally designed product interfaces.",
+          "why_id": "Skill khusus Claude untuk mengaudit dan merombak tampilan frontend hasil vibe-coding yang kaku menjadi antarmuka produk yang terdesain matang."
+        },
+        {
+          "repo": "floci-io/floci",
+          "role_en": "Always-Free Local AWS Emulator",
+          "role_id": "Emulator AWS Lokal Gratis Selamanya",
+          "why_en": "Lightweight, always-free open-source alternative to LocalStack so solo founders develop and test AWS S3, SQS, DynamoDB, and Lambda pipelines locally at $0 cloud cost.",
+          "why_id": "Alternatif open-source yang ringan dan gratis selamanya sebagai pengganti LocalStack untuk mengembangkan dan menguji layanan AWS secara lokal tanpa tagihan cloud."
         }
       ]
     },
@@ -790,6 +886,34 @@
           "role_id": "Router Prompt Pintar (Pangkas Biaya 40–70%)",
           "why_en": "Evaluates and routes every agent prompt to the most cost-effective capable model in under 50ms, slashing API bills by 40–70%.",
           "why_id": "Mengarahkan setiap prompt ke model yang paling pas dan hemat biaya dalam waktu <50ms, memangkas tagihan API sebesar 40–70%."
+        },
+        {
+          "repo": "Niko1221/Strata",
+          "role_en": "1-Click Consumer-Hardware Inference Engine",
+          "role_id": "Mesin Inferensi LLM Besar 1-Klik di PC",
+          "why_en": "One-click C++ inference engine built to run large open-weight AI models efficiently on everyday Mac, Windows, and Linux hardware at $0 per token.",
+          "why_id": "Mesin inferensi C++ 1-klik untuk menjalankan model AI berukuran besar secara efisien di laptop/PC Mac, Windows, maupun Linux dengan biaya token $0."
+        },
+        {
+          "repo": "jlcodes99/cockpit-tools",
+          "role_en": "Universal AI IDE Quota & Account Switcher",
+          "role_id": "Manajer Multi-Akun & Kuota Lintas AI IDE",
+          "why_en": "Fast Rust utility to manage accounts and switch quotas seamlessly across Antigravity, Codex, Cursor, Windsurf, Copilot, and Gemini CLI.",
+          "why_id": "Utilitas Rust cepat untuk mengelola multi-akun dan memantau kuota secara mulus lintas Antigravity, Codex, Cursor, Windsurf, Copilot, dan Gemini CLI."
+        },
+        {
+          "repo": "microsoft/SkillOpt",
+          "role_en": "Trajectory-Driven Agent Skill Optimizer",
+          "role_id": "Pengoptimal Skill Agen Otomatis (Microsoft)",
+          "why_en": "Microsoft's text-space optimizer that evolves reusable natural-language skills from agent execution traces—boosting accuracy without expensive model fine-tuning.",
+          "why_id": "Optimizer dari Microsoft yang menyempurnakan skill agen secara otomatis dari jejak eksekusi nyata sehingga akurasi meningkat tanpa biaya fine-tuning model."
+        },
+        {
+          "repo": "AgriciDaniel/claude-obsidian",
+          "role_en": "Self-Organizing AI Second Brain (Obsidian)",
+          "role_id": "Otak Kedua AI Otomatis (Obsidian + Claude)",
+          "why_en": "Turns Obsidian + Claude Code into a self-organizing company wiki: drop notes, transcripts, or specs and Claude reads, cross-links, and files them cleanly.",
+          "why_id": "Mengubah Obsidian + Claude Code menjadi wiki bisnis yang merapikan diri sendiri: masukkan catatan, transkrip, atau riset dan Claude otomatis menautkan serta mengarsipkannya."
         }
       ]
     },
@@ -797,7 +921,7 @@
       "id": "content-factory",
       "title_en": "5. Content Factory, Programmatic Video & Creative Suite (Organic Distribution)",
       "title_id": "5. Pabrik Konten, Video Terprogram & Creative Suite (Distribusi Organik)",
-      "desc_en": "Distribution is the hardest part of solo bisnis. Automate short-form video production, programmatic launch reels, studio screen recordings, and local voice cloning.",
+      "desc_en": "Distribution is the hardest part of a solo business. Automate short-form video production, programmatic launch reels, studio screen recordings, and local voice cloning.",
       "desc_id": "Distribusi adalah kunci utama solopreneur. Otomatisasi pembuatan video pendek, video peluncuran produk dengan kode, rekaman layar estetik, hingga kloning suara lokal.",
       "repos": [
         {
@@ -808,7 +932,7 @@
           "why_id": "Menghasilkan video pendek HD untuk TikTok, Reels, dan Shorts secara otomatis hanya dari satu topik atau kata kunci."
         },
         {
-          "repo": "calesthio/OpenMontage",
+          "repo": "OpenMontageInc/OpenMontage",
           "role_en": "Agentic Video Production Studio",
           "role_id": "Sistem Produksi Video Berbasis Agen",
           "why_en": "Open-source agentic video production system featuring 12 production pipelines and 100+ tools from script to render.",
@@ -931,7 +1055,8 @@
           "role_en": "Agentic Video Editing Engine",
           "role_id": "Pengeditan Video Otonom dengan Agen Coding",
           "why_en": "Lets coding agents autonomously cut, stitch, caption, and edit product and social videos through natural-language instructions.",
-          "why_id": "Memungkinkan agen coding mengedit, memotong, dan merakit video secara otomatis menggunakan perintah teks."
+          "why_id": "Memungkinkan agen coding mengedit, memotong, dan merakit video secara otomatis menggunakan perintah teks.",
+          "replacement": "nexu-io/openmotion, heygen-com/hyperframes, jub0t/Concat"
         },
         {
           "repo": "guillaumemeyer/watermarks-remover",
@@ -981,6 +1106,20 @@
           "role_id": "Alternatif Open-Source Gamma.app & Pitch Deck API",
           "why_en": "Self-hosted AI presentation generator and REST API to automate sales decks, client reports, and carousel slides (Gamma/Beautiful.ai replacement).",
           "why_id": "Generator presentasi AI mandiri lengkap dengan API untuk mengotomatiskan pembuatan sales deck dan laporan klien (pengganti Gamma.app)."
+        },
+        {
+          "repo": "nexu-io/openmotion",
+          "role_en": "Open-Source AI Motion Graphics & CapCut",
+          "role_id": "Alternatif Open-Source Claude Motion & CapCut",
+          "why_en": "Active replacement for stale Video-Use: turns any reference video into editable, on-brand motion graphics and promo edits without monthly SaaS rendering fees.",
+          "why_id": "Pengganti aktif Video-Use: mengubah video referensi menjadi motion graphics dan video promosi yang bisa diedit penuh sesuai identitas brand tanpa biaya langganan."
+        },
+        {
+          "repo": "mifi/lossless-cut",
+          "role_en": "Zero-Reencode Instant Video Trimmer",
+          "role_id": "Pemotong Video Instan Tanpa Render Ulang",
+          "why_en": "Swiss-army knife for trimming product demos, podcasts, and screen recordings losslessly in seconds—zero quality loss and zero slow FFmpeg re-encoding.",
+          "why_id": "Alat serbaguna untuk memotong rekaman demo produk, podcast, dan screencast secara instan tanpa kehilangan kualitas maupun proses render ulang yang lama."
         }
       ]
     },
@@ -1038,7 +1177,8 @@
           "role_en": "Unified Ads & Analytics MCP",
           "role_id": "MCP Terpadu Google Ads, Meta Ads & GA4",
           "why_en": "Connects Google Ads, Meta Ads (Facebook/IG), GA4, and Search Console directly to Claude, Cursor, or n8n.",
-          "why_id": "Menghubungkan data Google Ads, Meta Ads, Google Analytics 4, dan Search Console langsung ke agen AI atau n8n."
+          "why_id": "Menghubungkan data Google Ads, Meta Ads, Google Analytics 4, dan Search Console langsung ke agen AI atau n8n.",
+          "replacement": "googleads/google-ads-mcp, pipeboard-co/meta-ads-mcp, kLOsk/adloop, Ryze-AI-Adgent/marketing-engineering-skills"
         },
         {
           "repo": "gitroomhq/postiz-app",
@@ -1157,7 +1297,8 @@
           "role_en": "Behavioral Drip & Onboarding Automation",
           "role_id": "Otomatisasi Drip Email & Onboarding (Pengganti Customer.io)",
           "why_en": "Open-source customer engagement platform (Customer.io / Loops alternative) to trigger behavioral onboarding emails, trial nudges, and churn win-backs.",
-          "why_id": "Platform otomatisasi pesan berbasis perilaku user (pengganti Customer.io / Loops) untuk urutan email onboarding, pengingat masa trial, dan pencegahan churn."
+          "why_id": "Platform otomatisasi pesan berbasis perilaku user (pengganti Customer.io / Loops) untuk urutan email onboarding, pengingat masa trial, dan pencegahan churn.",
+          "replacement": "useplunk/plunk, mautic/mautic, Notifuse/notifuse"
         },
         {
           "repo": "ArnasDon/wacrm",
@@ -1172,6 +1313,62 @@
           "role_id": "Infrastruktur Email Khusus Agen AI + Approval",
           "why_en": "Gives your AI agents their own secure email inboxes over REST and MCP with human-in-the-loop approval before outbound sales/support emails are sent.",
           "why_id": "Memberi agen AI kotak masuk email sendiri via REST & MCP lengkap dengan fitur persetujuan manusia sebelum agen mengirim email ke klien."
+        },
+        {
+          "repo": "mautic/mautic",
+          "role_en": "Self-Hosted Behavioral Marketing Automation",
+          "role_id": "Otomatisasi Drip Email & Marketing Mandiri",
+          "why_en": "Active replacement for stale Dittofeed: full-featured open-source marketing automation platform for behavioral email drips, lead scoring, and multi-channel onboarding.",
+          "why_id": "Pengganti aktif Dittofeed: platform otomatisasi marketing open-source lengkap untuk rangkaian drip email berbasis perilaku, lead scoring, dan onboarding pelanggan."
+        },
+        {
+          "repo": "useplunk/plunk",
+          "role_en": "Developer-First Event & Drip Email Platform",
+          "role_id": "Platform Email Event-Driven & Drip (SES)",
+          "why_en": "Active replacement for stale Dittofeed: lightweight self-hosted email platform unifying behavioral onboarding triggers, campaigns, and transactional emails over cheap AWS SES.",
+          "why_id": "Pengganti aktif Dittofeed: platform email open-source modern yang menggabungkan alur drip berbasis event, broadcast, dan email transaksional di atas AWS SES murah."
+        },
+        {
+          "repo": "Notifuse/notifuse",
+          "role_en": "Visual MJML Newsletter & Transactional Suite",
+          "role_id": "Platform Newsletter MJML & Email Transaksional",
+          "why_en": "Fast Go-based self-hosted alternative to Brevo, Klaviyo, and Loops featuring a drag-and-drop MJML visual builder, Liquid templates, and built-in A/B testing.",
+          "why_id": "Alternatif self-hosted berbasis Go untuk Brevo, Klaviyo, dan Loops dengan editor visual MJML drag-and-drop, template Liquid, serta A/B testing bawaan."
+        },
+        {
+          "repo": "evolution-foundation/evolution-api",
+          "role_en": "Production WhatsApp Integration API",
+          "role_id": "API Integrasi WhatsApp Siap Produksi",
+          "why_en": "Battle-tested open-source WhatsApp API supporting multi-instance sessions with native integrations for n8n, Chatwoot, Typebot, and AI customer agents.",
+          "why_id": "API WhatsApp open-source teruji dengan dukungan multi-sesi serta integrasi bawaan ke n8n, Chatwoot, Typebot, dan agen AI layanan pelanggan."
+        },
+        {
+          "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+          "role_en": "49 Paid Ads, SEO & Growth Agent Skills",
+          "role_id": "49 Skill Agen Google/Meta Ads & SEO",
+          "why_en": "Active replacement for stale google-ads-meta-ads-mcp: equips Claude Code with 49 structured marketing skills spanning Google Ads, Meta Ads, technical SEO, and AI visibility.",
+          "why_id": "Pengganti aktif google-ads-meta-ads-mcp: membekali Claude Code dengan 49 skill pemasaran terstruktur untuk Google Ads, Meta Ads, audit SEO, dan visibilitas AI."
+        },
+        {
+          "repo": "googleads/google-ads-mcp",
+          "role_en": "Official Google Ads MCP Server",
+          "role_id": "Server MCP Resmi Google Ads",
+          "why_en": "Google's official Apache-2.0 MCP server enabling AI agents to query performance metrics, inspect keywords, and audit Google Ads campaigns directly.",
+          "why_id": "Server MCP resmi berlisensi Apache-2.0 dari Google agar agen AI dapat menarik metrik performa, memeriksa kata kunci, dan mengaudit kampanye Google Ads secara langsung."
+        },
+        {
+          "repo": "pipeboard-co/meta-ads-mcp",
+          "role_en": "Meta Ads (FB/IG) MCP Server",
+          "role_id": "Server MCP Manajemen Meta Ads (FB/IG)",
+          "why_en": "Active replacement for stale google-ads-meta-ads-mcp: connects Claude, Cursor, and ChatGPT to Facebook & Instagram Ads with 130+ tools for campaign audits, creatives, and budget ops.",
+          "why_id": "Pengganti aktif google-ads-meta-ads-mcp: menghubungkan Claude, Cursor, dan ChatGPT ke Facebook & Instagram Ads lewat 130+ tool untuk audit kampanye, materi iklan, dan anggaran."
+        },
+        {
+          "repo": "kLOsk/adloop",
+          "role_en": "Cross-Platform Ads & GA4 MCP (Preview-Safe)",
+          "role_id": "MCP Lintas Platform Iklan & GA4 (Aman)",
+          "why_en": "MIT-licensed MCP server covering Google Ads, Microsoft Ads, Reddit Ads, GA4, and Google Tag Manager where every campaign mutation is previewed before applying.",
+          "why_id": "Server MCP berlisensi MIT untuk Google Ads, Microsoft Ads, Reddit Ads, GA4, dan Tag Manager dengan mekanisme pratinjau wajib sebelum setiap perubahan iklan diterapkan."
         }
       ]
     },
@@ -1285,7 +1482,8 @@
           "role_en": "Legacy Open-Source Invoicing",
           "role_id": "Aplikasi Invoicing Lama",
           "why_en": "Open-source invoicing application for small businesses.",
-          "why_id": "Aplikasi pembuatan faktur open-source untuk bisnis kecil."
+          "why_id": "Aplikasi pembuatan faktur open-source untuk bisnis kecil.",
+          "replacement": "invoiceninja/invoiceninja, akaunting/akaunting"
         },
         {
           "repo": "docusealco/docuseal",
@@ -1341,7 +1539,8 @@
           "role_en": "0%-Fee QRIS/E-Wallet Webhook Bridge",
           "role_id": "Listener Pembayaran QRIS/E-Wallet ke Webhook",
           "why_en": "Android notification listener that forwards real-time QRIS and e-wallet payment amounts directly to your webhook server with zero gateway fees.",
-          "why_id": "Aplikasi Android yang membaca notifikasi pembayaran QRIS/e-wallet dan meneruskannya ke server webhook secara real-time tanpa biaya potongan gateway."
+          "why_id": "Aplikasi Android yang membaca notifikasi pembayaran QRIS/e-wallet dan meneruskannya ke server webhook secara real-time tanpa biaya potongan gateway.",
+          "replacement": "suriyadi15/qrishook, ardianryan/qbiz-qrisdinamis"
         },
         {
           "repo": "infiniflow/ragflow",
@@ -1545,6 +1744,55 @@
           "role_id": "API Lisensi Software & Distribusi Aplikasi Desktop/CLI",
           "why_en": "Open-source software licensing and distribution API for selling license keys, node-locked activations, and updates for desktop or CLI products.",
           "why_id": "API manajemen lisensi software open-source untuk memvalidasi serial key dan pembaruan jika kamu menjual aplikasi desktop, plugin, atau CLI."
+        },
+        {
+          "repo": "suriyadi15/qrishook",
+          "role_en": "0%-Fee Android QRIS Webhook Forwarder",
+          "role_id": "Penerus Webhook Notifikasi QRIS 0% Fee",
+          "why_en": "Active replacement for stale PayListen: MIT-licensed native Android Kotlin app that monitors merchant QRIS notifications and forwards parsed payment events directly to your webhook.",
+          "why_id": "Pengganti aktif PayListen: aplikasi Android Kotlin open-source (MIT) yang memantau notifikasi pembayaran QRIS merchant dan meneruskannya otomatis ke webhook bisnismu tanpa potongan fee."
+        },
+        {
+          "repo": "ardianryan/qbiz-qrisdinamis",
+          "role_en": "Self-Hosted Dynamic QRIS Gateway (GoBiz)",
+          "role_id": "Gateway QRIS Dinamis Mandiri (GoBiz)",
+          "why_en": "Active replacement for stale PayListen: self-hosted dynamic QRIS payment gateway hub for Indonesian GoPay/GoBiz merchants with automated sync and payment webhooks.",
+          "why_id": "Pengganti aktif PayListen: gateway QRIS dinamis self-hosted untuk merchant GoPay/GoBiz di Indonesia lengkap dengan sinkronisasi otomatis dan webhook pembayaran."
+        },
+        {
+          "repo": "btcpayserver/btcpayserver",
+          "role_en": "0%-Fee Self-Hosted Crypto Payment Processor",
+          "role_id": "Payment Gateway Kripto Mandiri 0% Fee",
+          "why_en": "MIT-licensed, self-hosted Bitcoin & Lightning payment processor with zero middlemen or transaction fees—ideal for borderless global digital products and SaaS.",
+          "why_id": "Prosesor pembayaran Bitcoin & Lightning mandiri berlisensi MIT tanpa perantara dan potongan fee—cocok untuk menjual produk digital dan SaaS lintas negara."
+        },
+        {
+          "repo": "BaaRai/ARTEX",
+          "role_en": "Evidence-Backed Multi-Agent AI Pentester",
+          "role_id": "Pentester AI Multi-Agen Berbasis Bukti HTTP",
+          "why_en": "Self-hosted, model-agnostic offensive security platform where planner and worker agents test real endpoints and bind every finding to reproducible HTTP receipts.",
+          "why_id": "Platform keamanan ofensif mandiri berbasis multi-agen yang menguji endpoint nyata dan menyertakan bukti transaksi HTTP yang bisa direproduksi pada setiap temuan celah."
+        },
+        {
+          "repo": "fosrl/pangolin",
+          "role_en": "Self-Hosted Cloudflare Tunnel & Reverse Proxy",
+          "role_id": "Alternatif Mandiri Cloudflare Tunnel & Proxy",
+          "why_en": "WireGuard-based tunneled reverse proxy with built-in SSO, access control, and automatic TLS—securely expose private apps and homelab/VPS services without SaaS lock-in.",
+          "why_id": "Reverse proxy berbasis tunnel WireGuard dengan SSO, kontrol akses, dan TLS otomatis untuk mengekspos layanan VPS/homelab secara aman tanpa ketergantungan Cloudflare."
+        },
+        {
+          "repo": "oblien/openship",
+          "role_en": "Self-Hosted Git-to-TLS Deployment PaaS",
+          "role_id": "Platform Deploy CI/CD & TLS Mandiri",
+          "why_en": "Open-source deployment platform with built-in CI/CD, routing, and automatic TLS termination operable from a CLI, web dashboard, or desktop app.",
+          "why_id": "Platform deployment open-source lengkap dengan CI/CD bawaan, routing domain, dan SSL otomatis yang bisa dikendalikan dari CLI, dashboard web, maupun aplikasi desktop."
+        },
+        {
+          "repo": "rybbit-io/rybbit",
+          "role_en": "Intuitive Privacy-First Web & Funnel Analytics",
+          "role_id": "Analitik Web, Funnel & Replay Ramah Privasi",
+          "why_en": "Modern open-source Google Analytics replacement combining cookie-free traffic tracking, conversion funnels, and session insights in a crisp self-hosted UI.",
+          "why_id": "Pengganti modern Google Analytics yang ramah privasi dengan pelacakan trafik bebas cookie, funnel konversi, dan insight pengguna dalam antarmuka self-hosted yang bersih."
         }
       ]
     }
