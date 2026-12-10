@@ -1718,6 +1718,13 @@
           "why_id": "Platform halaman status publik, manajemen insiden, dan pemantau kecepatan respon API lintas negara."
         },
         {
+          "repo": "NikKurkov/sitewatcher",
+          "role_en": "Website Uptime & Expiry Monitoring",
+          "role_id": "Pemantauan Uptime dan Masa Berlaku Situs",
+          "why_en": "Self-hosted website availability, response-time history, TLS certificate and domain expiry checks, and public status pages without a monitoring subscription.",
+          "why_id": "Memantau ketersediaan situs, riwayat waktu respons, masa berlaku sertifikat TLS dan domain, serta menyediakan halaman status publik tanpa langganan pemantauan."
+        },
+        {
           "repo": "solidtime-io/solidtime",
           "role_en": "Modern Agency & Freelance Time Tracker",
           "role_id": "Pelacak Waktu Kerja & Tagihan Jam Klien (Toggl)",
