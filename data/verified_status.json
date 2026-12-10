@@ -1,8 +1,8 @@
 {
   "verified_at": "2026-12-10",
   "cutoff_date": "2026-11-10",
-  "total_audited": 246,
-  "total_active": 235,
+  "total_audited": 247,
+  "total_active": 236,
   "total_eliminated": 11,
   "categories": [
     {
@@ -567,7 +567,7 @@
           "why_id": "Kumpulan skill agen untuk rekayasa perangkat lunak nyata: perencanaan arsitektur, TDD, dan review kode ketat.",
           "nameWithOwner": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
-          "stargazerCount": 343649,
+          "stargazerCount": 343648,
           "pushedAt": "2026-12-09T11:24:15Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -607,7 +607,7 @@
           "why_id": "Sistem optimasi performa agent harness yang menambahkan insting, memori, keamanan, dan alur riset sebelum coding.",
           "nameWithOwner": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
-          "stargazerCount": 320257,
+          "stargazerCount": 320258,
           "pushedAt": "2026-12-07T20:54:38Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -647,8 +647,8 @@
           "why_id": "Agen otonom dari Nous Research yang terus berkembang mengikuti pola kerjamu, lengkap dengan memori dan kontrol dari HP.",
           "nameWithOwner": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
-          "stargazerCount": 269686,
-          "pushedAt": "2026-12-10T01:05:23Z",
+          "stargazerCount": 269687,
+          "pushedAt": "2026-12-10T01:05:52Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -668,7 +668,7 @@
           "nameWithOwner": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
           "stargazerCount": 232075,
-          "pushedAt": "2026-12-10T01:04:02Z",
+          "pushedAt": "2026-12-10T01:06:05Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -745,8 +745,8 @@
           "why_id": "Pusat komando untuk menjalankan banyak agen coding secara paralel di Git worktree yang terpisah.",
           "nameWithOwner": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
-          "stargazerCount": 169445,
-          "pushedAt": "2026-12-10T01:02:01Z",
+          "stargazerCount": 169446,
+          "pushedAt": "2026-12-10T01:05:31Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -765,7 +765,7 @@
           "why_id": "Agen coding resmi Anthropic di terminal yang memahami seluruh codebase, menjalankan tes, dan mengeksekusi git workflow.",
           "nameWithOwner": "anthropics/claude-code",
           "url": "https://github.com/anthropics/claude-code",
-          "stargazerCount": 158696,
+          "stargazerCount": 158697,
           "pushedAt": "2026-12-10T00:54:33Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -944,7 +944,7 @@
           "nameWithOwner": "ruvnet/ruflo",
           "url": "https://github.com/ruvnet/ruflo",
           "stargazerCount": 83811,
-          "pushedAt": "2026-12-10T01:05:20Z",
+          "pushedAt": "2026-12-10T01:05:33Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1023,7 +1023,7 @@
           "why_id": "Menjalankan DeepSeek Harness langsung di ponsel sekaligus mengendalikan dan memantau agen otonom yang berjalan di komputermu dari mana saja.",
           "nameWithOwner": "ccch1mneyyy/dsh-Go",
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "stargazerCount": 41923,
+          "stargazerCount": 41925,
           "pushedAt": "2026-12-10T00:52:20Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1123,7 +1123,7 @@
           "why_id": "Pantau, arahkan, dan beri persetujuan ke banyak agen coding sekaligus langsung dari layar HP maupun desktop.",
           "nameWithOwner": "getpaseo/paseo",
           "url": "https://github.com/getpaseo/paseo",
-          "stargazerCount": 27654,
+          "stargazerCount": 27656,
           "pushedAt": "2026-12-10T00:42:39Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1232,7 +1232,7 @@
           "why_id": "Mengubah seluruh codebase, skema database SQL, dan dokumentasi menjadi knowledge graph AST deterministik agar agen memahami arsitektur secara instan.",
           "nameWithOwner": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
-          "stargazerCount": 159123,
+          "stargazerCount": 159124,
           "pushedAt": "2026-12-09T01:27:19Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1252,7 +1252,7 @@
           "why_id": "Toolkit resmi GitHub untuk Spec-Driven Development agar agen coding membangun fitur berdasarkan spesifikasi terstruktur tanpa halusinasi.",
           "nameWithOwner": "github/spec-kit",
           "url": "https://github.com/github/spec-kit",
-          "stargazerCount": 154830,
+          "stargazerCount": 154831,
           "pushedAt": "2026-12-09T23:04:27Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1510,7 +1510,7 @@
           "why_id": "Memberi agen coding akses langsung ke Chrome DevTools untuk memeriksa bug tampilan DOM, error console, dan performa kecepatan web.",
           "nameWithOwner": "ChromeDevTools/chrome-devtools-mcp",
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "stargazerCount": 62994,
+          "stargazerCount": 62995,
           "pushedAt": "2026-12-09T20:46:49Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2140,7 +2140,7 @@
           "nameWithOwner": "BerriAI/litellm",
           "url": "https://github.com/BerriAI/litellm",
           "stargazerCount": 64861,
-          "pushedAt": "2026-12-10T01:04:17Z",
+          "pushedAt": "2026-12-10T01:06:15Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2159,7 +2159,7 @@
           "why_id": "Menyatukan 34 penyedia LLM gratis (635 endpoint model) di balik satu endpoint /v1 dengan fitur rotasi pintar dan auto-failover.",
           "nameWithOwner": "tashfeenahmed/freellmapi",
           "url": "https://github.com/tashfeenahmed/freellmapi",
-          "stargazerCount": 63988,
+          "stargazerCount": 63989,
           "pushedAt": "2026-12-09T11:36:46Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2446,7 +2446,7 @@
           "why_id": "Alat wajib di balik layar untuk mengunduh video referensi, podcast, dan konten kompetitor dari 1.000+ situs ke pipeline pengeditan AI lokal.",
           "nameWithOwner": "yt-dlp/yt-dlp",
           "url": "https://github.com/yt-dlp/yt-dlp",
-          "stargazerCount": 214253,
+          "stargazerCount": 214254,
           "pushedAt": "2026-12-09T16:44:04Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2527,7 +2527,7 @@
           "nameWithOwner": "heygen-com/hyperframes",
           "url": "https://github.com/heygen-com/hyperframes",
           "stargazerCount": 97986,
-          "pushedAt": "2026-12-10T01:02:44Z",
+          "pushedAt": "2026-12-10T01:06:09Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2627,7 +2627,7 @@
           "nameWithOwner": "jamiepine/voicebox",
           "url": "https://github.com/jamiepine/voicebox",
           "stargazerCount": 62405,
-          "pushedAt": "2026-12-09T01:37:07Z",
+          "pushedAt": "2026-12-10T01:05:59Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2806,7 +2806,7 @@
           "why_id": "Pengganti CapCut yang 100% gratis, berjalan lokal, dan bisa dikendalikan secara otomatis oleh agen AI melalui JSON-RPC API maupun MCP.",
           "nameWithOwner": "jub0t/Concat",
           "url": "https://github.com/jub0t/Concat",
-          "stargazerCount": 25729,
+          "stargazerCount": 25730,
           "pushedAt": "2026-12-10T00:28:00Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3036,7 +3036,7 @@
           "nameWithOwner": "TryGhost/Ghost",
           "url": "https://github.com/TryGhost/Ghost",
           "stargazerCount": 56013,
-          "pushedAt": "2026-12-10T00:43:36Z",
+          "pushedAt": "2026-12-10T01:05:52Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4118,7 +4118,7 @@
           "why_id": "Platform keamanan ofensif mandiri berbasis multi-agen yang menguji endpoint nyata dan menyertakan bukti transaksi HTTP yang bisa direproduksi pada setiap temuan celah.",
           "nameWithOwner": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
-          "stargazerCount": 35727,
+          "stargazerCount": 35728,
           "pushedAt": "2026-12-09T23:47:48Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4158,8 +4158,8 @@
           "why_id": "Platform open-source untuk mengelola, merotasi, dan mengamankan seluruh file .env serta API key lintas server dan agen AI.",
           "nameWithOwner": "Infisical/infisical",
           "url": "https://github.com/Infisical/infisical",
-          "stargazerCount": 33524,
-          "pushedAt": "2026-12-10T01:01:48Z",
+          "stargazerCount": 33525,
+          "pushedAt": "2026-12-10T01:05:54Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4748,6 +4748,26 @@
             "spdxId": "MIT"
           },
           "description": "An unofficial, self-hosted dynamic QRIS payment gateway for Gopay merchants—features automated GoBiz sync, POS integration, and HMAC webhooks.",
+          "category_en": "7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics"
+        },
+        {
+          "repo": "NikKurkov/sitewatcher",
+          "role_en": "Website Uptime & Expiry Monitoring",
+          "role_id": "Pemantauan Uptime dan Masa Berlaku Situs",
+          "why_en": "Self-hosted website availability, response-time history, TLS certificate and domain expiry checks, and public status pages without a monitoring subscription.",
+          "why_id": "Memantau ketersediaan situs, riwayat waktu respons, masa berlaku sertifikat TLS dan domain, serta menyediakan halaman status publik tanpa langganan pemantauan.",
+          "nameWithOwner": "NikKurkov/sitewatcher",
+          "url": "https://github.com/NikKurkov/sitewatcher",
+          "stargazerCount": 6,
+          "pushedAt": "2026-12-07T23:22:34Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "Python"
+          },
+          "licenseInfo": {
+            "spdxId": "MIT"
+          },
+          "description": "Makes sure that everything is fine with your site.",
           "category_en": "7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics"
         }
       ]

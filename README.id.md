@@ -4,7 +4,7 @@
 
 **Kurasi Repositori GitHub Open-Source & Agentic AI Hulu-ke-Hilir untuk Solopreneur, Indie Hacker, dan One-Person Company.**
 
-[![Active Repositories](https://img.shields.io/badge/Repo_Aktif_(%3C30_Hari)-235_Terverifikasi-10b981?style=for-the-badge)](https://github.com/ridloabelian/awesome-one-person-company)
+[![Active Repositories](https://img.shields.io/badge/Repo_Aktif_(%3C30_Hari)-236_Terverifikasi-10b981?style=for-the-badge)](https://github.com/ridloabelian/awesome-one-person-company)
 [![Last Audit](https://img.shields.io/badge/Audit_Otomatis_Terakhir-2026-12-10-3b82f6?style=for-the-badge)](./data/verified_status.json)
 [![Agent Skill Ready](https://img.shields.io/badge/Agent_Skill-SKILL.md_Siap_Pakai-8b5cf6?style=for-the-badge)](./SKILL.md)
 [![License: MIT](https://img.shields.io/badge/Lisensi-MIT-f59e0b?style=for-the-badge)](./LICENSE)
@@ -190,7 +190,7 @@ _Distribusi adalah kunci utama solopreneur. Otomatisasi pembuatan video pendek, 
 | **[storytold/photocraft](https://github.com/storytold/photocraft)** | `Editor Foto Modern Berbasis Rust` | ⭐ 83.9k | `2026-12-10` | 🟢 Aktif | Editor foto open-source super cepat yang ditulis dari nol dengan Rust sebagai alternatif ringan Photoshop. |
 | **[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)** | `Pembuat Pitch Deck PowerPoint AI` | ⭐ 83.5k | `2026-12-09` | 🟢 Aktif | Mengubah dokumen atau topik menjadi file presentasi PowerPoint asli lengkap dengan grafik, shape, dan animasi. |
 | **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** | `Pembuatan Video Terprogram dengan React` | ⭐ 78.7k | `2026-12-09` | 🟢 Aktif | Membuat video peluncuran produk dan konten sosial media dinamis secara terprogram menggunakan komponen React. |
-| **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** | `Studio Suara AI Open-Source` | ⭐ 62.4k | `2026-12-09` | 🟢 Aktif | Kloning suara, dikte, dan buat narasi suara berkualitas tinggi untuk konten video maupun produk digital. |
+| **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** | `Studio Suara AI Open-Source` | ⭐ 62.4k | `2026-12-10` | 🟢 Aktif | Kloning suara, dikte, dan buat narasi suara berkualitas tinggi untuk konten video maupun produk digital. |
 | **[mifi/lossless-cut](https://github.com/mifi/lossless-cut)** | `Pemotong Video Instan Tanpa Render Ulang` | ⭐ 46.9k | `2026-12-09` | 🟢 Aktif | Alat serbaguna untuk memotong rekaman demo produk, podcast, dan screencast secara instan tanpa kehilangan kualitas maupun proses render ulang yang lama. |
 | **[storytold/artcraft](https://github.com/storytold/artcraft)** | `Ekosistem Pengganti Adobe Creative Cloud (Pure Rust)` | ⭐ 43.4k | `2026-12-09` | 🟢 Aktif | Ekosistem aplikasi kreatif open-source berbasis Rust yang menggantikan Premiere (FilmCraft), Illustrator (VectorCraft), dan After Effects (EffectCraft). |
 | **[Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)** | `Studio Gambar & Video AI Mandiri (600+ Model)` | ⭐ 38.4k | `2026-12-09` | 🟢 Aktif | Studio pembuatan gambar dan video AI mandiri yang mendukung integrasi lebih dari 600 model (Flux, Kling, Sora, Veo, Wan). |
@@ -310,6 +310,7 @@ _Pangkas biaya cloud 80–90% dengan 1 VPS, otomatisasi operasional lewat n8n, u
 | **[keygen-sh/keygen-api](https://github.com/keygen-sh/keygen-api)** | `API Lisensi Software & Distribusi Aplikasi Desktop/CLI` | ⭐ 1.7k | `2026-12-09` | 🟢 Aktif | API manajemen lisensi software open-source untuk memvalidasi serial key dan pembaruan jika kamu menjual aplikasi desktop, plugin, atau CLI. |
 | **[suriyadi15/qrishook](https://github.com/suriyadi15/qrishook)** | `Penerus Webhook Notifikasi QRIS 0% Fee` | ⭐ 17 | `2026-11-18` | 🟢 Aktif | Pengganti aktif PayListen: aplikasi Android Kotlin open-source (MIT) yang memantau notifikasi pembayaran QRIS merchant dan meneruskannya otomatis ke webhook bisnismu tanpa potongan fee. |
 | **[ardianryan/qbiz-qrisdinamis](https://github.com/ardianryan/qbiz-qrisdinamis)** | `Gateway QRIS Dinamis Mandiri (GoBiz)` | ⭐ 16 | `2026-11-30` | 🟢 Aktif | Pengganti aktif PayListen: gateway QRIS dinamis self-hosted untuk merchant GoPay/GoBiz di Indonesia lengkap dengan sinkronisasi otomatis dan webhook pembayaran. |
+| **[NikKurkov/sitewatcher](https://github.com/NikKurkov/sitewatcher)** | `Pemantauan Uptime dan Masa Berlaku Situs` | ⭐ 6 | `2026-12-07` | 🟢 Aktif | Memantau ketersediaan situs, riwayat waktu respons, masa berlaku sertifikat TLS dan domain, serta menyediakan halaman status publik tanpa langganan pemantauan. |
 
 ---
 

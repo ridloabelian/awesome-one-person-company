@@ -4,7 +4,7 @@
 
 **The Living, End-to-End Open-Source & Agentic AI Stack for Solopreneurs, Indie Hackers, and One-Person Companies.**
 
-[![Active Repositories](https://img.shields.io/badge/Active_Repos_(%3C30d)-235_Verified-10b981?style=for-the-badge)](https://github.com/ridloabelian/awesome-one-person-company)
+[![Active Repositories](https://img.shields.io/badge/Active_Repos_(%3C30d)-236_Verified-10b981?style=for-the-badge)](https://github.com/ridloabelian/awesome-one-person-company)
 [![Last Audit](https://img.shields.io/badge/Last_Auto_Audit-2026-12-10-3b82f6?style=for-the-badge)](./data/verified_status.json)
 [![Agent Skill Ready](https://img.shields.io/badge/Agent_Skill-SKILL.md_Included-8b5cf6?style=for-the-badge)](./SKILL.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
@@ -79,7 +79,7 @@ flowchart TD
 - [4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory](#4-zero-cost-ai-ops-token-compressors-free-ai-gateways-agent-memory) (24 active repos)
 - [5. Content Factory, Programmatic Video & Creative Suite (Organic Distribution)](#5-content-factory-programmatic-video-creative-suite-organic-distribution) (26 active repos)
 - [6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM](#6-go-to-market-seogeo-paid-ads-social-scheduling-whatsapp-crm) (32 active repos)
-- [7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics](#7-downstream-back-office-self-hosted-paas-automation-pentesting-billing-analytics) (57 active repos)
+- [7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics](#7-downstream-back-office-self-hosted-paas-automation-pentesting-billing-analytics) (58 active repos)
 - [💡 The Ultimate $5/mo Lean VPS Stack](#-the-ultimate-5mo-lean-vps-stack)
 - [🤖 Use as an AI Agent Skill](#-use-as-an-ai-agent-skill)
 - [🪦 Eliminated Stale Repositories (>30 Days Inactive)](#-eliminated-stale-repositories-30-days-inactive)
@@ -249,7 +249,7 @@ _Distribution is the hardest part of a solo business. Automate short-form video 
 | **[storytold/photocraft](https://github.com/storytold/photocraft)** | `Pure-Rust Photoshop Alternative` | ⭐ 83.9k | `2026-12-10` | 🟢 Active | Blazing-fast open-source photo editor written from scratch in pure Rust (part of the Craft creative suite). |
 | **[hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)** | `AI Native PowerPoint Generator` | ⭐ 83.5k | `2026-12-09` | 🟢 Active | Turns documents or topics into real, native PowerPoint decks with editable shapes, charts, and transitions. |
 | **[remotion-dev/remotion](https://github.com/remotion-dev/remotion)** | `Programmatic React Video` | ⭐ 78.7k | `2026-12-09` | 🟢 Active | Create programmatic product launch videos, personalized user recaps, and dynamic social videos using React. |
-| **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** | `Open-Source AI Voice Studio` | ⭐ 62.4k | `2026-12-09` | 🟢 Active | Clone voices, dictate, and generate lifelike narration for product videos and audiobooks locally. |
+| **[jamiepine/voicebox](https://github.com/jamiepine/voicebox)** | `Open-Source AI Voice Studio` | ⭐ 62.4k | `2026-12-10` | 🟢 Active | Clone voices, dictate, and generate lifelike narration for product videos and audiobooks locally. |
 | **[mifi/lossless-cut](https://github.com/mifi/lossless-cut)** | `Zero-Reencode Instant Video Trimmer` | ⭐ 46.9k | `2026-12-09` | 🟢 Active | Swiss-army knife for trimming product demos, podcasts, and screen recordings losslessly in seconds—zero quality loss and zero slow FFmpeg re-encoding. |
 | **[storytold/artcraft](https://github.com/storytold/artcraft)** | `Pure-Rust Adobe Creative Cloud Suite` | ⭐ 43.4k | `2026-12-09` | 🟢 Active | The umbrella engine behind FilmCraft (Premiere), VectorCraft (Illustrator), EffectCraft (After Effects), LightCraft (Lightroom), and WordCraft. |
 | **[Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)** | `Self-Hosted 600-Model Media Studio` | ⭐ 38.4k | `2026-12-09` | 🟢 Active | Open-source, self-hosted AI image and video generation workspace supporting Flux, Kling, Sora, Veo, and Wan in one unified UI. |
@@ -369,6 +369,7 @@ _Slash cloud hosting bills by 80–90% on a single VPS, automate back-office wor
 | **[keygen-sh/keygen-api](https://github.com/keygen-sh/keygen-api)** | `Software License Key & Distribution API` | ⭐ 1.7k | `2026-12-09` | 🟢 Active | Open-source software licensing and distribution API for selling license keys, node-locked activations, and updates for desktop or CLI products. |
 | **[suriyadi15/qrishook](https://github.com/suriyadi15/qrishook)** | `0%-Fee Android QRIS Webhook Forwarder` | ⭐ 17 | `2026-11-18` | 🟢 Active | Active replacement for stale PayListen: MIT-licensed native Android Kotlin app that monitors merchant QRIS notifications and forwards parsed payment events directly to your webhook. |
 | **[ardianryan/qbiz-qrisdinamis](https://github.com/ardianryan/qbiz-qrisdinamis)** | `Self-Hosted Dynamic QRIS Gateway (GoBiz)` | ⭐ 16 | `2026-11-30` | 🟢 Active | Active replacement for stale PayListen: self-hosted dynamic QRIS payment gateway hub for Indonesian GoPay/GoBiz merchants with automated sync and payment webhooks. |
+| **[NikKurkov/sitewatcher](https://github.com/NikKurkov/sitewatcher)** | `Website Uptime & Expiry Monitoring` | ⭐ 6 | `2026-12-07` | 🟢 Active | Self-hosted website availability, response-time history, TLS certificate and domain expiry checks, and public status pages without a monitoring subscription. |
 
 ---
 
