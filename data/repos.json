@@ -453,6 +453,13 @@
           "role_id": "Runtime Agen Otonom dengan VM Sandbox",
           "why_en": "Open-source autonomous agent runtime that provisions a dedicated virtual machine so bots can safely browse, run scripts, and complete multi-step ops independently.",
           "why_id": "Runtime agen otonom open-source yang menyediakan mesin virtual (VM) khusus agar bot bisa menjelajah web, menjalankan skrip, dan menuntaskan tugas operasional secara aman."
+        },
+        {
+          "repo": "Orkas-AI/Orkas",
+          "role_en": "Local-First AI Workspace",
+          "role_id": "Ruang Kerja AI Lokal",
+          "why_en": "Lets solo operators turn project files into editable reports, spreadsheets and presentations by coordinating desktop agents, with a choice of managed models or supported providers.",
+          "why_id": "Membantu pengusaha solo membuat laporan, lembar kerja, dan presentasi yang bisa diedit dari berkas proyek melalui koordinasi agen desktop, dengan pilihan model terkelola atau penyedia yang didukung."
         }
       ]
     },
