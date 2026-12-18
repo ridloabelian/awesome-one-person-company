@@ -1383,6 +1383,13 @@
           "role_id": "Server MCP Pra-Pemeriksaan Aturan Subreddit & Publikasi Reddit",
           "why_en": "MIT-licensed zero-dependency Python 3.10+ stdio MCP server (v0.2.0) for SeedTopic (https://seedtopic.com/en/home) with offline zero-key --demo mode. Lets solo founders' AI agents run 0-credit subreddit rule and 3-tier deletion-risk pre-checks (https://seedtopic.com/tools/subreddit-precheck?lang=en), verify logged-out visibility, and submit compliant Reddit posts, comments, and OP replies via REST API (https://seedtopic.com/api-docs?lang=en#mcp).",
           "why_id": "Server MCP stdio Python 3.10+ open-source (MIT, tanpa dependensi pihak ketiga, v0.2.0) untuk SeedTopic (https://seedtopic.com/en/home) dengan mode offline --demo tanpa API key. Membantu agen AI solo founder menjalankan pra-pemeriksaan aturan subreddit dan risiko penghapusan 3 tingkat (0 kredit) di https://seedtopic.com/tools/subreddit-precheck?lang=en, memverifikasi visibilitas publik, serta mengirim postingan dan komentar Reddit yang patuh aturan melalui REST API (https://seedtopic.com/api-docs?lang=en#mcp)."
+        },
+        {
+          "repo": "bulkpublish/bulkpublish-ai-toolkit",
+          "role_en": "Social Media Scheduling MCP Server & Agent Skills",
+          "role_id": "Server MCP Penjadwalan Media Sosial & Agent Skill",
+          "why_en": "MIT-licensed MCP server and agent skills for BulkPublish (https://www.bulkpublish.com). Lets a solo founder's AI agent schedule and publish posts, upload media and pull analytics across 15 social networks, including X, LinkedIn, Instagram, TikTok, YouTube, Threads and Bluesky. Works with BulkPublish's free plan.",
+          "why_id": "Server MCP dan agent skill open-source (MIT) untuk BulkPublish (https://www.bulkpublish.com). Membantu agen AI solo founder menjadwalkan dan menerbitkan postingan, mengunggah media, dan menarik analitik di 15 jaringan sosial, termasuk X, LinkedIn, Instagram, TikTok, YouTube, Threads, dan Bluesky. Bisa dipakai dengan paket gratis BulkPublish."
         }
       ]
     },

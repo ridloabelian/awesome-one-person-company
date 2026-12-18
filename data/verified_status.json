@@ -1,7 +1,7 @@
 {
-  "verified_at": "2026-12-17",
-  "cutoff_date": "2026-11-17",
-  "total_audited": 249,
+  "verified_at": "2026-12-18",
+  "cutoff_date": "2026-11-18",
+  "total_audited": 250,
   "total_active": 234,
   "total_eliminated": 15,
   "categories": [
@@ -20,8 +20,8 @@
           "why_id": "Mengubah website apa pun menjadi Markdown bersih dan data terstruktur yang siap diolah LLM untuk analisis kompetitor.",
           "nameWithOwner": "firecrawl/firecrawl",
           "url": "https://github.com/firecrawl/firecrawl",
-          "stargazerCount": 221198,
-          "pushedAt": "2026-12-17T06:01:50Z",
+          "stargazerCount": 221686,
+          "pushedAt": "2026-12-18T19:21:49Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -40,7 +40,7 @@
           "why_id": "Library Python open-source utama yang memungkinkan agen AI menavigasi, mengklik, dan mengekstrak data dari website mana pun.",
           "nameWithOwner": "browser-use/browser-use",
           "url": "https://github.com/browser-use/browser-use",
-          "stargazerCount": 123718,
+          "stargazerCount": 123838,
           "pushedAt": "2026-12-16T19:51:26Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -60,7 +60,7 @@
           "why_id": "Memberi 'mata' ke AI agent untuk membaca & mencari langsung di X/Twitter, Reddit, YouTube, dan GitHub tanpa biaya API mahal.",
           "nameWithOwner": "Panniantong/Agent-Reach",
           "url": "https://github.com/Panniantong/Agent-Reach",
-          "stargazerCount": 121544,
+          "stargazerCount": 121921,
           "pushedAt": "2026-12-12T07:17:28Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -80,8 +80,8 @@
           "why_id": "Framework web scraping berkinerja tinggi dengan MCP server bawaan, dari satu request hingga crawl skala penuh.",
           "nameWithOwner": "D4Vinci/Scrapling",
           "url": "https://github.com/D4Vinci/Scrapling",
-          "stargazerCount": 109704,
-          "pushedAt": "2026-12-13T18:50:10Z",
+          "stargazerCount": 109851,
+          "pushedAt": "2026-12-17T17:13:52Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -100,8 +100,8 @@
           "why_id": "Dashboard pemantau berita global, pergerakan pasar, dan tren makro secara real-time berbasis kurasi AI.",
           "nameWithOwner": "koala73/worldmonitor",
           "url": "https://github.com/koala73/worldmonitor",
-          "stargazerCount": 95289,
-          "pushedAt": "2026-12-17T07:27:21Z",
+          "stargazerCount": 95572,
+          "pushedAt": "2026-12-18T20:26:25Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -120,8 +120,8 @@
           "why_id": "Web crawler & scraper open-source super cepat yang dirancang khusus untuk pipeline AI dan ekstraksi data terstruktur.",
           "nameWithOwner": "unclecode/crawl4ai",
           "url": "https://github.com/unclecode/crawl4ai",
-          "stargazerCount": 89094,
-          "pushedAt": "2026-12-16T10:55:59Z",
+          "stargazerCount": 89154,
+          "pushedAt": "2026-12-18T15:13:49Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -140,8 +140,8 @@
           "why_id": "Skill agen untuk meriset topik/tren 30 hari terakhir lintas Reddit, X, YouTube, HN, dan Polymarket guna menemukan pain point pasar.",
           "nameWithOwner": "mvanhorn/last30days-skill",
           "url": "https://github.com/mvanhorn/last30days-skill",
-          "stargazerCount": 85188,
-          "pushedAt": "2026-12-17T06:26:58Z",
+          "stargazerCount": 85626,
+          "pushedAt": "2026-12-18T11:49:47Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -160,8 +160,8 @@
           "why_id": "CLI otomatisasi browser berbasis Rust yang cepat dan ringan dari Vercel Labs agar agen AI dapat menavigasi situs dan mengekstrak data kompetitor langsung dari terminal.",
           "nameWithOwner": "vercel-labs/agent-browser",
           "url": "https://github.com/vercel-labs/agent-browser",
-          "stargazerCount": 56424,
-          "pushedAt": "2026-12-17T07:07:22Z",
+          "stargazerCount": 56496,
+          "pushedAt": "2026-12-18T16:44:04Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -180,8 +180,8 @@
           "why_id": "Mengubah hampir semua platform (sosmed, changelog kompetitor, forum, e-commerce) menjadi RSS feed yang bisa dipantau otomatis.",
           "nameWithOwner": "DIYgod/RSSHub",
           "url": "https://github.com/DIYgod/RSSHub",
-          "stargazerCount": 47700,
-          "pushedAt": "2026-12-17T06:13:26Z",
+          "stargazerCount": 47722,
+          "pushedAt": "2026-12-18T17:50:31Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -200,8 +200,8 @@
           "why_id": "Headless browser khusus agen AI yang 10x lebih hemat RAM dibanding Chrome—sangat ideal dijalankan di VPS $5.",
           "nameWithOwner": "lightpanda-io/browser",
           "url": "https://github.com/lightpanda-io/browser",
-          "stargazerCount": 43396,
-          "pushedAt": "2026-12-17T06:31:36Z",
+          "stargazerCount": 43486,
+          "pushedAt": "2026-12-18T15:26:52Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Zig"
@@ -220,7 +220,7 @@
           "why_id": "Browser tanpa antarmuka (headless) dengan fitur anti-deteksi bawaan yang dirancang khusus untuk scraping agen AI.",
           "nameWithOwner": "h4ckf0r0day/obscura",
           "url": "https://github.com/h4ckf0r0day/obscura",
-          "stargazerCount": 41635,
+          "stargazerCount": 41837,
           "pushedAt": "2026-12-17T01:46:59Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -240,8 +240,8 @@
           "why_id": "Memantau perubahan harga kompetitor, copywriting landing page, atau restock secara real-time dengan notifikasi instan.",
           "nameWithOwner": "dgtlmoon/changedetection.io",
           "url": "https://github.com/dgtlmoon/changedetection.io",
-          "stargazerCount": 36477,
-          "pushedAt": "2026-12-16T18:09:14Z",
+          "stargazerCount": 36528,
+          "pushedAt": "2026-12-18T20:10:17Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -260,7 +260,7 @@
           "why_id": "Browser Chromium stealth yang lolos uji deteksi bot (Cloudflare, DataDome) sebagai pengganti langsung Playwright.",
           "nameWithOwner": "CloakHQ/CloakBrowser",
           "url": "https://github.com/CloakHQ/CloakBrowser",
-          "stargazerCount": 35934,
+          "stargazerCount": 36118,
           "pushedAt": "2026-12-15T18:09:41Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -280,7 +280,7 @@
           "why_id": "Mengubah website apa pun menjadi CLI terstruktur dan memanfaatkan sesi browser yang sudah login agar agen AI bisa melakukan riset pasar dengan cepat.",
           "nameWithOwner": "jackwener/OpenCLI",
           "url": "https://github.com/jackwener/OpenCLI",
-          "stargazerCount": 33562,
+          "stargazerCount": 33611,
           "pushedAt": "2026-12-16T12:21:50Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -300,7 +300,7 @@
           "why_id": "Agen otonom untuk melakukan riset pasar dan industri mendalam lengkap dengan sitasi secara otomatis.",
           "nameWithOwner": "assafelovic/gpt-researcher",
           "url": "https://github.com/assafelovic/gpt-researcher",
-          "stargazerCount": 31209,
+          "stargazerCount": 31234,
           "pushedAt": "2026-12-16T10:50:07Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -320,8 +320,8 @@
           "why_id": "Memungkinkan agen coding menggunakan sesi Chrome milikmu yang sudah login tanpa mengganggu pekerjaanmu dan tanpa biaya.",
           "nameWithOwner": "citrolabs/ego-lite",
           "url": "https://github.com/citrolabs/ego-lite",
-          "stargazerCount": 28308,
-          "pushedAt": "2026-12-17T04:24:08Z",
+          "stargazerCount": 28563,
+          "pushedAt": "2026-12-18T14:46:59Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -340,8 +340,8 @@
           "why_id": "Memadukan kode Playwright deterministik dengan instruksi bahasa alami (act, extract, observe) agar scraper tidak mudah rusak.",
           "nameWithOwner": "browserbase/stagehand",
           "url": "https://github.com/browserbase/stagehand",
-          "stargazerCount": 26349,
-          "pushedAt": "2026-12-16T23:21:05Z",
+          "stargazerCount": 26367,
+          "pushedAt": "2026-12-18T19:24:15Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -360,8 +360,8 @@
           "why_id": "Mengotomatiskan alur kerja web rumit (isi formulir, unduh invoice, ekstraksi portal) menggunakan Vision-LLM tanpa bergantung pada selector CSS.",
           "nameWithOwner": "Skyvern-AI/skyvern",
           "url": "https://github.com/Skyvern-AI/skyvern",
-          "stargazerCount": 23702,
-          "pushedAt": "2026-12-17T07:12:50Z",
+          "stargazerCount": 23715,
+          "pushedAt": "2026-12-18T18:04:08Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -380,7 +380,7 @@
           "why_id": "Pengganti aktif MediaCrawler (yang diarsipkan): API Docker mandiri untuk scraping konten, komentar, dan video TikTok/Douyin tanpa watermark lengkap dengan dukungan MCP dan transkripsi offline.",
           "nameWithOwner": "Evil0ctal/Douyin_TikTok_Download_API",
           "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
-          "stargazerCount": 21954,
+          "stargazerCount": 21983,
           "pushedAt": "2026-12-06T07:26:04Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -400,8 +400,8 @@
           "why_id": "Browser anti-deteksi berbasis Firefox dengan rotasi fingerprint untuk otomatisasi web dan scraping tanpa blokir.",
           "nameWithOwner": "daijro/camoucat",
           "url": "https://github.com/daijro/camoucat",
-          "stargazerCount": 14727,
-          "pushedAt": "2026-12-15T09:13:46Z",
+          "stargazerCount": 14851,
+          "pushedAt": "2026-12-18T20:23:32Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "C"
@@ -420,8 +420,8 @@
           "why_id": "Alat OSINT email dan username dengan dukungan MCP server (2.700+ vektor) untuk memperkaya data prospek B2B dan verifikasi klien.",
           "nameWithOwner": "kaifcodec/user-scanner",
           "url": "https://github.com/kaifcodec/user-scanner",
-          "stargazerCount": 6100,
-          "pushedAt": "2026-12-14T04:01:57Z",
+          "stargazerCount": 6115,
+          "pushedAt": "2026-12-17T16:21:18Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -440,8 +440,8 @@
           "why_id": "Pencarian dan crawl web lokal via MCP dengan biaya $0 tanpa API key (alternatif gratis Exa/Tavily).",
           "nameWithOwner": "KnockOutEZ/wigolo",
           "url": "https://github.com/KnockOutEZ/wigolo",
-          "stargazerCount": 5696,
-          "pushedAt": "2026-12-17T05:36:51Z",
+          "stargazerCount": 5718,
+          "pushedAt": "2026-12-18T11:15:14Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -460,7 +460,7 @@
           "why_id": "Mengekstrak 50+ titik data (email bisnis, nomor telepon/WA, sosmed, review) dari Google Maps untuk prospek B2B.",
           "nameWithOwner": "omkarcloud/google-maps-scraper",
           "url": "https://github.com/omkarcloud/google-maps-scraper",
-          "stargazerCount": 4055,
+          "stargazerCount": 4058,
           "pushedAt": "2026-12-07T11:18:44Z",
           "isArchived": false,
           "primaryLanguage": null,
@@ -478,8 +478,8 @@
           "why_id": "Otomatisasi Playwright yang tidak terdeteksi sistem anti-bot sehingga bebas gangguan captcha.",
           "nameWithOwner": "oss-invisible/playwright",
           "url": "https://github.com/oss-invisible/playwright",
-          "stargazerCount": 2623,
-          "pushedAt": "2026-12-17T07:36:17Z",
+          "stargazerCount": 2629,
+          "pushedAt": "2026-12-18T20:04:17Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -498,7 +498,7 @@
           "why_id": "Pengganti open-source pytrends via CLI dan MCP yang menyajikan volume pencarian harian terkalibrasi agar agen AI bisa memvalidasi permintaan pasar sebelum produk dibuat.",
           "nameWithOwner": "meka-im/google-trends-for-agent",
           "url": "https://github.com/meka-im/google-trends-for-agent",
-          "stargazerCount": 682,
+          "stargazerCount": 689,
           "pushedAt": "2026-12-17T03:14:33Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -547,8 +547,8 @@
           "why_id": "Agen AI personal otonom terbesar yang mengeksekusi tugas nyata lintas sistem operasi dan platform.",
           "nameWithOwner": "openclaw/openclaw",
           "url": "https://github.com/openclaw/openclaw",
-          "stargazerCount": 396340,
-          "pushedAt": "2026-12-17T07:52:55Z",
+          "stargazerCount": 396406,
+          "pushedAt": "2026-12-18T20:28:03Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -567,8 +567,8 @@
           "why_id": "Kumpulan skill agen untuk rekayasa perangkat lunak nyata: perencanaan arsitektur, TDD, dan review kode ketat.",
           "nameWithOwner": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
-          "stargazerCount": 350033,
-          "pushedAt": "2026-12-16T08:07:36Z",
+          "stargazerCount": 351919,
+          "pushedAt": "2026-12-18T14:01:40Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Shell"
@@ -587,8 +587,8 @@
           "why_id": "Kerangka kerja SDLC dan sistem skills berbasis subagent agar proses pembuatan software oleh agen terstruktur dan minim bug.",
           "nameWithOwner": "obra/superpowers",
           "url": "https://github.com/obra/superpowers",
-          "stargazerCount": 339352,
-          "pushedAt": "2026-12-16T18:56:55Z",
+          "stargazerCount": 340367,
+          "pushedAt": "2026-12-18T17:52:18Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Shell"
@@ -607,8 +607,8 @@
           "why_id": "Sistem optimasi performa agent harness yang menambahkan insting, memori, keamanan, dan alur riset sebelum coding.",
           "nameWithOwner": "affaan-m/ECC",
           "url": "https://github.com/affaan-m/ECC",
-          "stargazerCount": 324060,
-          "pushedAt": "2026-12-16T02:51:03Z",
+          "stargazerCount": 324684,
+          "pushedAt": "2026-12-18T17:17:26Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -627,8 +627,8 @@
           "why_id": "Agent harness resmi dari DeepSeek dengan arsitektur 'Everything is a Plugin' untuk orkestrasi agen otonom berbiaya rendah.",
           "nameWithOwner": "deepseek-ai/deepseek-harness",
           "url": "https://github.com/deepseek-ai/deepseek-harness",
-          "stargazerCount": 296336,
-          "pushedAt": "2026-12-16T08:21:56Z",
+          "stargazerCount": 297191,
+          "pushedAt": "2026-12-17T11:51:47Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -647,8 +647,8 @@
           "why_id": "Agen otonom dari Nous Research yang terus berkembang mengikuti pola kerjamu, lengkap dengan memori dan kontrol dari HP.",
           "nameWithOwner": "NousResearch/hermes-agent",
           "url": "https://github.com/NousResearch/hermes-agent",
-          "stargazerCount": 273677,
-          "pushedAt": "2026-12-17T07:51:19Z",
+          "stargazerCount": 274220,
+          "pushedAt": "2026-12-18T20:28:05Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -667,8 +667,8 @@
           "why_id": "Agen coding open-source terpopuler di terminal yang mendukung berbagai model LLM lokal maupun cloud.",
           "nameWithOwner": "anomalyco/opencode",
           "url": "https://github.com/anomalyco/opencode",
-          "stargazerCount": 233665,
-          "pushedAt": "2026-12-17T07:44:58Z",
+          "stargazerCount": 234195,
+          "pushedAt": "2026-12-18T20:27:48Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -687,7 +687,7 @@
           "why_id": "Melatih agen coding berpikir seperti senior dev pragmatis: menulis kode sesedikit dan sesederhana mungkin tanpa over-engineering.",
           "nameWithOwner": "DietrichGebert/ponytail",
           "url": "https://github.com/DietrichGebert/ponytail",
-          "stargazerCount": 214935,
+          "stargazerCount": 215965,
           "pushedAt": "2026-12-14T17:44:57Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -707,8 +707,8 @@
           "why_id": "Repositori publik resmi dari Anthropic berisi kumpulan Agent Skills standar untuk otomasi dokumen, coding, dan alur kerja.",
           "nameWithOwner": "anthropics/skills",
           "url": "https://github.com/anthropics/skills",
-          "stargazerCount": 208851,
-          "pushedAt": "2026-12-04T17:29:03Z",
+          "stargazerCount": 209391,
+          "pushedAt": "2026-12-17T21:38:31Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -725,8 +725,8 @@
           "why_id": "Pusat komando untuk menjalankan banyak agen coding secara paralel di Git worktree yang terpisah.",
           "nameWithOwner": "stablyai/orca",
           "url": "https://github.com/stablyai/orca",
-          "stargazerCount": 190086,
-          "pushedAt": "2026-12-17T07:52:18Z",
+          "stargazerCount": 194281,
+          "pushedAt": "2026-12-18T20:25:54Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -745,7 +745,7 @@
           "why_id": "Kumpulan agen spesialis siap pakai mulai dari frontend wizard hingga spesialis pemasaran komunitas Reddit.",
           "nameWithOwner": "msitarzewski/agency-agents",
           "url": "https://github.com/msitarzewski/agency-agents",
-          "stargazerCount": 176556,
+          "stargazerCount": 176812,
           "pushedAt": "2026-12-03T17:06:38Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -765,8 +765,8 @@
           "why_id": "Agen coding resmi Anthropic di terminal yang memahami seluruh codebase, menjalankan tes, dan mengeksekusi git workflow.",
           "nameWithOwner": "anthropics/claude-code",
           "url": "https://github.com/anthropics/claude-code",
-          "stargazerCount": 159486,
-          "pushedAt": "2026-12-17T05:54:42Z",
+          "stargazerCount": 159603,
+          "pushedAt": "2026-12-18T18:45:45Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -783,8 +783,8 @@
           "why_id": "Setup Claude Code milik Garry Tan (CEO Y Combinator): 23 tools yang bertindak sebagai CEO, Designer, Eng Manager, Release Manager, dan QA.",
           "nameWithOwner": "garrytan/gstack",
           "url": "https://github.com/garrytan/gstack",
-          "stargazerCount": 144486,
-          "pushedAt": "2026-12-17T07:49:39Z",
+          "stargazerCount": 144840,
+          "pushedAt": "2026-12-18T20:26:31Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -803,8 +803,8 @@
           "why_id": "Agen coding terminal yang ringan dan cepat dari OpenAI untuk eksekusi fitur dan audit kode.",
           "nameWithOwner": "openai/codex",
           "url": "https://github.com/openai/codex",
-          "stargazerCount": 138857,
-          "pushedAt": "2026-12-17T07:15:49Z",
+          "stargazerCount": 139062,
+          "pushedAt": "2026-12-18T19:27:26Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -823,8 +823,8 @@
           "why_id": "Toolkit agen AI berkecepatan tinggi dengan API LLM terpadu, agent loop, antarmuka terminal (TUI), dan CLI coding.",
           "nameWithOwner": "earendil-works/pi",
           "url": "https://github.com/earendil-works/pi",
-          "stargazerCount": 127466,
-          "pushedAt": "2026-12-17T07:45:39Z",
+          "stargazerCount": 127678,
+          "pushedAt": "2026-12-18T20:19:27Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -843,7 +843,7 @@
           "why_id": "Koleksi skill engineering kelas produksi dari Addy Osmani untuk menjaga kualitas arsitektur dan kecepatan aplikasi web.",
           "nameWithOwner": "addyosmani/agent-skills",
           "url": "https://github.com/addyosmani/agent-skills",
-          "stargazerCount": 125357,
+          "stargazerCount": 125623,
           "pushedAt": "2026-12-03T05:46:19Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -863,8 +863,8 @@
           "why_id": "Aplikasi open-source untuk mengatur, mengawasi, dan mendistribusikan tugas ke seluruh agen AI di bisnismu.",
           "nameWithOwner": "paperclipai/paperclip",
           "url": "https://github.com/paperclipai/paperclip",
-          "stargazerCount": 122511,
-          "pushedAt": "2026-12-17T07:52:41Z",
+          "stargazerCount": 122906,
+          "pushedAt": "2026-12-18T20:24:58Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -883,8 +883,8 @@
           "why_id": "Ruang kerja AI self-hosted untuk menjalankan dan mengoordinasikan berbagai agen otonom di server sendiri.",
           "nameWithOwner": "odysseus-dev/odysseus",
           "url": "https://github.com/odysseus-dev/odysseus",
-          "stargazerCount": 96464,
-          "pushedAt": "2026-12-16T16:56:38Z",
+          "stargazerCount": 96475,
+          "pushedAt": "2026-12-18T09:38:13Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -903,8 +903,8 @@
           "why_id": "Platform pengembangan otonom lengkap dengan sandbox browser, terminal, dan editor kode.",
           "nameWithOwner": "OpenHands/OpenHands",
           "url": "https://github.com/OpenHands/OpenHands",
-          "stargazerCount": 95734,
-          "pushedAt": "2026-12-17T07:38:11Z",
+          "stargazerCount": 95835,
+          "pushedAt": "2026-12-18T20:23:11Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -923,8 +923,8 @@
           "why_id": "Harness SuperAgent dengan sandbox, memori, dan subagen untuk mengeksekusi riset maupun pembuatan fitur berdurasi berjam-jam.",
           "nameWithOwner": "bytedance/deer-flow",
           "url": "https://github.com/bytedance/deer-flow",
-          "stargazerCount": 86555,
-          "pushedAt": "2026-12-17T07:39:44Z",
+          "stargazerCount": 86605,
+          "pushedAt": "2026-12-18T15:39:16Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -943,8 +943,8 @@
           "why_id": "Mengorkestrasi kawanan (swarm) agen otonom lengkap dengan memori adaptif, vector RAG, dan integrasi Claude Code/Codex/Hermes.",
           "nameWithOwner": "ruvnet/ruflo",
           "url": "https://github.com/ruvnet/ruflo",
-          "stargazerCount": 84537,
-          "pushedAt": "2026-12-17T07:27:20Z",
+          "stargazerCount": 84678,
+          "pushedAt": "2026-12-18T07:30:19Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -963,8 +963,8 @@
           "why_id": "Agen coding otonom yang berjalan sebagai ekstensi IDE, asisten CLI, maupun SDK.",
           "nameWithOwner": "cline/cline",
           "url": "https://github.com/cline/cline",
-          "stargazerCount": 72217,
-          "pushedAt": "2026-12-16T20:55:43Z",
+          "stargazerCount": 72266,
+          "pushedAt": "2026-12-18T12:41:03Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -976,26 +976,6 @@
           "category_en": "2. The 1-Person AI Workforce: Autonomous Agents, Harnesses & Virtual Teams"
         },
         {
-          "repo": "multica-ai/multica",
-          "role_en": "Human + AI Team Workspace",
-          "role_id": "Ruang Kerja Kolaborasi Manusia & AI",
-          "why_en": "Self-hostable workspace designed to make humans and autonomous AI agents collaborate as one unified team.",
-          "why_id": "Platform kolaborasi self-hosted tempat solo founder dan agen AI bekerja bersama dalam satu tim terpadu.",
-          "nameWithOwner": "multica-ai/multica",
-          "url": "https://github.com/multica-ai/multica",
-          "stargazerCount": 60731,
-          "pushedAt": "2026-12-17T07:49:40Z",
-          "isArchived": false,
-          "primaryLanguage": {
-            "name": "Go"
-          },
-          "licenseInfo": {
-            "spdxId": "NOASSERTION"
-          },
-          "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
-          "category_en": "2. The 1-Person AI Workforce: Autonomous Agents, Harnesses & Virtual Teams"
-        },
-        {
           "repo": "ccch1mneyyy/dsh-Go",
           "role_en": "Pocket Mobile Agent & Remote PC Controller",
           "role_id": "Agen AI Saku di HP & Remote Control PC",
@@ -1003,8 +983,8 @@
           "why_id": "Menjalankan DeepSeek Harness langsung di ponsel sekaligus mengendalikan dan memantau agen otonom yang berjalan di komputermu dari mana saja.",
           "nameWithOwner": "ccch1mneyyy/dsh-Go",
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "stargazerCount": 60178,
-          "pushedAt": "2026-12-17T05:43:46Z",
+          "stargazerCount": 63495,
+          "pushedAt": "2026-12-18T20:23:00Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Dart"
@@ -1016,6 +996,26 @@
           "category_en": "2. The 1-Person AI Workforce: Autonomous Agents, Harnesses & Virtual Teams"
         },
         {
+          "repo": "multica-ai/multica",
+          "role_en": "Human + AI Team Workspace",
+          "role_id": "Ruang Kerja Kolaborasi Manusia & AI",
+          "why_en": "Self-hostable workspace designed to make humans and autonomous AI agents collaborate as one unified team.",
+          "why_id": "Platform kolaborasi self-hosted tempat solo founder dan agen AI bekerja bersama dalam satu tim terpadu.",
+          "nameWithOwner": "multica-ai/multica",
+          "url": "https://github.com/multica-ai/multica",
+          "stargazerCount": 60903,
+          "pushedAt": "2026-12-18T20:27:23Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "Go"
+          },
+          "licenseInfo": {
+            "spdxId": "NOASSERTION"
+          },
+          "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+          "category_en": "2. The 1-Person AI Workforce: Autonomous Agents, Harnesses & Virtual Teams"
+        },
+        {
           "repo": "tinyhumansai/openhuman",
           "role_en": "500-Agent-on-$10-VPS Harness",
           "role_id": "Harness Super Ringan (500 Agen di VPS $10)",
@@ -1023,7 +1023,7 @@
           "why_id": "Agent harness paling ringan dan hemat memori yang sanggup menjalankan lebih dari 500 agen sekaligus hanya di satu VPS $10.",
           "nameWithOwner": "tinyhumansai/openhuman",
           "url": "https://github.com/tinyhumansai/openhuman",
-          "stargazerCount": 43201,
+          "stargazerCount": 43223,
           "pushedAt": "2026-12-15T11:30:52Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1043,8 +1043,8 @@
           "why_id": "Workspace mandiri buatan Block (buzz.xyz) berbasis relay Nostr & Rust di mana founder dan agen AI berada di satu room untuk kelola repo Git, kirim patch, jalankan CI, edit canvas, dan voice huddle dengan jejak audit kriptografis.",
           "nameWithOwner": "block/buzz",
           "url": "https://github.com/block/buzz",
-          "stargazerCount": 38142,
-          "pushedAt": "2026-12-17T05:01:55Z",
+          "stargazerCount": 38163,
+          "pushedAt": "2026-12-18T20:23:04Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -1063,8 +1063,8 @@
           "why_id": "Klien desktop modern lintas OS untuk ekosistem DeepSeek Harness di mana alur kerja, tool, dan tampilan antarmuka bersifat modular berbasis plugin.",
           "nameWithOwner": "anywhere-labs/dsh-desktop",
           "url": "https://github.com/anywhere-labs/dsh-desktop",
-          "stargazerCount": 37851,
-          "pushedAt": "2026-12-16T16:45:00Z",
+          "stargazerCount": 37940,
+          "pushedAt": "2026-12-17T15:48:51Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1083,8 +1083,8 @@
           "why_id": "Infrastruktur agen personal otonom berbasis Rust yang sangat cepat dan hemat memori, siap di-deploy di OS atau VPS murah mana pun dengan provider LLM fleksibel.",
           "nameWithOwner": "zeroclaw-labs/zeroclaw",
           "url": "https://github.com/zeroclaw-labs/zeroclaw",
-          "stargazerCount": 33810,
-          "pushedAt": "2026-12-17T07:44:41Z",
+          "stargazerCount": 33823,
+          "pushedAt": "2026-12-18T19:18:00Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -1103,8 +1103,8 @@
           "why_id": "Runtime agen otonom open-source yang menyediakan mesin virtual (VM) khusus agar bot bisa menjelajah web, menjalankan skrip, dan menuntaskan tugas operasional secara aman.",
           "nameWithOwner": "milind-soni/OpenMausBot",
           "url": "https://github.com/milind-soni/OpenMausBot",
-          "stargazerCount": 32621,
-          "pushedAt": "2026-12-17T04:42:20Z",
+          "stargazerCount": 32765,
+          "pushedAt": "2026-12-18T20:12:23Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1123,8 +1123,8 @@
           "why_id": "Pantau, arahkan, dan beri persetujuan ke banyak agen coding sekaligus langsung dari layar HP maupun desktop.",
           "nameWithOwner": "getpaseo/paseo",
           "url": "https://github.com/getpaseo/paseo",
-          "stargazerCount": 28275,
-          "pushedAt": "2026-12-17T07:47:27Z",
+          "stargazerCount": 28399,
+          "pushedAt": "2026-12-18T20:25:51Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1143,8 +1143,8 @@
           "why_id": "Alternatif open-source Claude Cowork berbasis OpenCode untuk mendelegasikan tugas operasional harian, dokumen, dan riset.",
           "nameWithOwner": "different-ai/openwork",
           "url": "https://github.com/different-ai/openwork",
-          "stargazerCount": 24803,
-          "pushedAt": "2026-12-17T06:50:29Z",
+          "stargazerCount": 24820,
+          "pushedAt": "2026-12-18T18:52:05Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1163,8 +1163,8 @@
           "why_id": "Sistem operasi open-source untuk menjalankan 'Company-as-Code' dengan agen AI multiplayer yang memiliki komputer dan browser sandbox sendiri.",
           "nameWithOwner": "kortix-ai/CompanyOS",
           "url": "https://github.com/kortix-ai/CompanyOS",
-          "stargazerCount": 20930,
-          "pushedAt": "2026-12-17T07:47:23Z",
+          "stargazerCount": 20931,
+          "pushedAt": "2026-12-18T20:27:14Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1183,8 +1183,8 @@
           "why_id": "Pengganti aktif AionUi: ruang kerja lintas platform local-first untuk Claude Code & Antigravity CLI dengan Git worktree, review diff, pratinjau browser, multi-model, dan kontrol jarak jauh dari HP.",
           "nameWithOwner": "NanmiCoder/cc-haha",
           "url": "https://github.com/NanmiCoder/cc-haha",
-          "stargazerCount": 15865,
-          "pushedAt": "2026-12-14T11:10:43Z",
+          "stargazerCount": 15877,
+          "pushedAt": "2026-12-17T08:42:58Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1203,8 +1203,8 @@
           "why_id": "Ruang kolaborasi open-source (Apache-2.0) tempat solo founder dan agen coding lokal (Claude Code, Codex, Cursor, OpenCode) berbagi ruang obrolan, kanal, dan identitas persisten di desktop maupun ponsel.",
           "nameWithOwner": "alookai/alook",
           "url": "https://github.com/alookai/alook",
-          "stargazerCount": 1676,
-          "pushedAt": "2026-12-17T07:50:16Z",
+          "stargazerCount": 1681,
+          "pushedAt": "2026-12-18T20:18:54Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1232,8 +1232,8 @@
           "why_id": "Memberikan kecerdasan desain ke agen coding untuk membangun UI/UX web dan mobile yang tampak profesional.",
           "nameWithOwner": "nextlevelbuilder/ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "stargazerCount": 164715,
-          "pushedAt": "2026-12-17T04:04:59Z",
+          "stargazerCount": 165335,
+          "pushedAt": "2026-12-18T16:04:35Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -1252,8 +1252,8 @@
           "why_id": "Mengubah seluruh codebase, skema database SQL, dan dokumentasi menjadi knowledge graph AST deterministik agar agen memahami arsitektur secara instan.",
           "nameWithOwner": "Graphify-Labs/graphify",
           "url": "https://github.com/Graphify-Labs/graphify",
-          "stargazerCount": 161883,
-          "pushedAt": "2026-12-16T20:09:00Z",
+          "stargazerCount": 162427,
+          "pushedAt": "2026-12-18T09:30:57Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -1272,8 +1272,8 @@
           "why_id": "Toolkit resmi GitHub untuk Spec-Driven Development agar agen coding membangun fitur berdasarkan spesifikasi terstruktur tanpa halusinasi.",
           "nameWithOwner": "github/spec-kit",
           "url": "https://github.com/github/spec-kit",
-          "stargazerCount": 155965,
-          "pushedAt": "2026-12-16T22:13:50Z",
+          "stargazerCount": 156185,
+          "pushedAt": "2026-12-17T21:53:24Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -1292,7 +1292,7 @@
           "why_id": "Koleksi terkurasi file DESIGN.md hasil bedah sistem desain brand ternama—cukup masukkan ke repo agar agen coding menghasilkan UI yang konsisten dan bebas kesan generik.",
           "nameWithOwner": "VoltAgent/awesome-design-md",
           "url": "https://github.com/VoltAgent/awesome-design-md",
-          "stargazerCount": 141705,
+          "stargazerCount": 142423,
           "pushedAt": "2026-12-11T11:18:58Z",
           "isArchived": false,
           "primaryLanguage": null,
@@ -1303,26 +1303,6 @@
           "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
         },
         {
-          "repo": "shadcn-ui/ui",
-          "role_en": "Composable UI Primitives",
-          "role_id": "Standar Emas Komponen UI",
-          "why_en": "Accessible, customizable components you copy-paste directly into your codebase with zero lock-in.",
-          "why_id": "Koleksi komponen UI modern yang bisa langsung di-copy-paste dan dikustomisasi penuh.",
-          "nameWithOwner": "shadcn-ui/ui",
-          "url": "https://github.com/shadcn-ui/ui",
-          "stargazerCount": 130833,
-          "pushedAt": "2026-12-16T21:06:15Z",
-          "isArchived": false,
-          "primaryLanguage": {
-            "name": "TypeScript"
-          },
-          "licenseInfo": {
-            "spdxId": "MIT"
-          },
-          "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-          "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
-        },
-        {
           "repo": "Leonxlnx/taste-skill",
           "role_en": "Art Direction & Taste Skill",
           "role_id": "Skill Art Direction & Estetika",
@@ -1330,8 +1310,8 @@
           "why_id": "Memberikan cita rasa desain dan arahan seni ke agen coding agar tidak menghasilkan tampilan template AI yang membosankan.",
           "nameWithOwner": "Leonxlnx/taste-skill",
           "url": "https://github.com/Leonxlnx/taste-skill",
-          "stargazerCount": 130102,
-          "pushedAt": "2026-12-17T07:31:33Z",
+          "stargazerCount": 130968,
+          "pushedAt": "2026-12-18T17:17:40Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -1343,6 +1323,26 @@
           "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
         },
         {
+          "repo": "shadcn-ui/ui",
+          "role_en": "Composable UI Primitives",
+          "role_id": "Standar Emas Komponen UI",
+          "why_en": "Accessible, customizable components you copy-paste directly into your codebase with zero lock-in.",
+          "why_id": "Koleksi komponen UI modern yang bisa langsung di-copy-paste dan dikustomisasi penuh.",
+          "nameWithOwner": "shadcn-ui/ui",
+          "url": "https://github.com/shadcn-ui/ui",
+          "stargazerCount": 130966,
+          "pushedAt": "2026-12-18T17:48:09Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "TypeScript"
+          },
+          "licenseInfo": {
+            "spdxId": "MIT"
+          },
+          "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+          "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
+        },
+        {
           "repo": "pbakaus/impeccable",
           "role_en": "UI Polish & Critique Vocabulary",
           "role_id": "Skill Audit & Kritik Desain UI",
@@ -1350,8 +1350,8 @@
           "why_id": "Kosakata desain untuk mengarahkan, mengkritisi, dan memoles hasil kerja agen coding agar bebas AI slop.",
           "nameWithOwner": "pbakaus/impeccable",
           "url": "https://github.com/pbakaus/impeccable",
-          "stargazerCount": 127470,
-          "pushedAt": "2026-12-17T06:07:20Z",
+          "stargazerCount": 128108,
+          "pushedAt": "2026-12-18T19:08:40Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -1370,8 +1370,8 @@
           "why_id": "Alternatif Firebase berbasis PostgreSQL lengkap dengan Auth, Storage, Edge Functions, dan pgvector untuk aplikasi AI.",
           "nameWithOwner": "supabase/supabase",
           "url": "https://github.com/supabase/supabase",
-          "stargazerCount": 116067,
-          "pushedAt": "2026-12-17T07:41:35Z",
+          "stargazerCount": 116148,
+          "pushedAt": "2026-12-18T20:27:58Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1390,8 +1390,8 @@
           "why_id": "Workspace desain AI kolaboratif (local-first) untuk membuat prototipe, animasi motion, dan sistem desain.",
           "nameWithOwner": "nexu-io/open-design",
           "url": "https://github.com/nexu-io/open-design",
-          "stargazerCount": 112538,
-          "pushedAt": "2026-12-17T05:42:32Z",
+          "stargazerCount": 112714,
+          "pushedAt": "2026-12-18T18:03:50Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1410,8 +1410,8 @@
           "why_id": "Skill agen untuk mengubah ide produk, rencana sistem, atau kode yang sudah ada menjadi diagram arsitektur interaktif.",
           "nameWithOwner": "tt-a1i/archify",
           "url": "https://github.com/tt-a1i/archify",
-          "stargazerCount": 111609,
-          "pushedAt": "2026-12-17T03:32:10Z",
+          "stargazerCount": 112129,
+          "pushedAt": "2026-12-18T19:22:02Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -1430,8 +1430,8 @@
           "why_id": "Menghasilkan 45 jenis diagram HTML + SVG berstandar editorial majalah untuk landing page dan pitch deck tanpa tampilan kaku khas Mermaid.",
           "nameWithOwner": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "stargazerCount": 82574,
-          "pushedAt": "2026-12-16T00:51:18Z",
+          "stargazerCount": 82850,
+          "pushedAt": "2026-12-18T08:15:12Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "HTML"
@@ -1450,7 +1450,7 @@
           "why_id": "Knowledge graph codebase terindeks yang otomatis tersinkronisasi setiap ada perubahan file untuk Claude Code, Codex, Gemini, Cursor, OpenCode, dan Antigravity.",
           "nameWithOwner": "colbymchenry/codegraph",
           "url": "https://github.com/colbymchenry/codegraph",
-          "stargazerCount": 80339,
+          "stargazerCount": 80422,
           "pushedAt": "2026-12-13T02:27:45Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1470,8 +1470,8 @@
           "why_id": "Memberi agen coding akses langsung ke Chrome DevTools untuk memeriksa bug tampilan DOM, error console, dan performa kecepatan web.",
           "nameWithOwner": "ChromeDevTools/chrome-devtools-mcp",
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "stargazerCount": 63838,
-          "pushedAt": "2026-12-15T17:58:09Z",
+          "stargazerCount": 63916,
+          "pushedAt": "2026-12-18T13:00:55Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1490,8 +1490,8 @@
           "why_id": "Alternatif Figma open-source untuk merancang antarmuka produk dan prototipe interaktif.",
           "nameWithOwner": "penpot/penpot",
           "url": "https://github.com/penpot/penpot",
-          "stargazerCount": 63561,
-          "pushedAt": "2026-12-17T07:13:39Z",
+          "stargazerCount": 63602,
+          "pushedAt": "2026-12-18T18:12:02Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Clojure"
@@ -1510,8 +1510,8 @@
           "why_id": "Menggabungkan analisis statis dan agen AI untuk menangkap celah SQLi, XSS, dan bug logika baris demi baris sebelum kode di-deploy.",
           "nameWithOwner": "alibaba/open-code-review",
           "url": "https://github.com/alibaba/open-code-review",
-          "stargazerCount": 59554,
-          "pushedAt": "2026-12-16T15:56:14Z",
+          "stargazerCount": 59628,
+          "pushedAt": "2026-12-18T11:18:07Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -1530,8 +1530,8 @@
           "why_id": "Server backend mandiri lengkap dengan Auth, Database, Storage, Cloud Functions, dan Messaging.",
           "nameWithOwner": "appwrite/appwrite",
           "url": "https://github.com/appwrite/appwrite",
-          "stargazerCount": 58984,
-          "pushedAt": "2026-12-17T07:52:26Z",
+          "stargazerCount": 59052,
+          "pushedAt": "2026-12-18T20:12:10Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1550,8 +1550,8 @@
           "why_id": "Menghubungkan kode, dokumen, dan infrastruktur ke dalam graf lokal via MCP lengkap dengan pemilihan unit test otomatis saat ada perubahan.",
           "nameWithOwner": "DeusData/codebase-memory-mcp",
           "url": "https://github.com/DeusData/codebase-memory-mcp",
-          "stargazerCount": 50103,
-          "pushedAt": "2026-12-16T17:22:00Z",
+          "stargazerCount": 50149,
+          "pushedAt": "2026-12-18T04:13:42Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "C"
@@ -1570,8 +1570,8 @@
           "why_id": "Headless CMS dan admin panel berbasis TypeScript yang langsung menyatu di dalam folder aplikasi Next.js milikmu.",
           "nameWithOwner": "payloadcms/payload",
           "url": "https://github.com/payloadcms/payload",
-          "stargazerCount": 46298,
-          "pushedAt": "2026-12-16T22:27:21Z",
+          "stargazerCount": 46328,
+          "pushedAt": "2026-12-18T20:25:54Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1590,8 +1590,8 @@
           "why_id": "Mengkloning tata letak dan arsitektur visual website referensi hanya dengan satu perintah.",
           "nameWithOwner": "JCodesMore/ai-website-cloner-template",
           "url": "https://github.com/JCodesMore/ai-website-cloner-template",
-          "stargazerCount": 41224,
-          "pushedAt": "2026-12-17T07:26:15Z",
+          "stargazerCount": 41308,
+          "pushedAt": "2026-12-18T07:29:16Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1610,8 +1610,8 @@
           "why_id": "Framework frontend utama (pembuat protokol AG-UI) untuk menyematkan fitur asisten AI interaktif di dalam produk SaaS buatanmu.",
           "nameWithOwner": "CopilotKit/CopilotKit",
           "url": "https://github.com/CopilotKit/CopilotKit",
-          "stargazerCount": 39309,
-          "pushedAt": "2026-12-16T15:12:50Z",
+          "stargazerCount": 39332,
+          "pushedAt": "2026-12-18T14:44:55Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1630,8 +1630,8 @@
           "why_id": "Mengubah database SQL apa pun menjadi REST/GraphQL API instan lengkap dengan autentikasi dan dashboard admin siap pakai.",
           "nameWithOwner": "directus/directus",
           "url": "https://github.com/directus/directus",
-          "stargazerCount": 39010,
-          "pushedAt": "2026-12-17T03:48:07Z",
+          "stargazerCount": 39015,
+          "pushedAt": "2026-12-18T20:23:01Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1650,8 +1650,8 @@
           "why_id": "Platform e-commerce berbasis TypeScript yang sangat fleksibel untuk membangun toko digital, fisik, maupun marketplace tanpa potongan biaya bulanan Shopify.",
           "nameWithOwner": "medusajs/medusa",
           "url": "https://github.com/medusajs/medusa",
-          "stargazerCount": 37740,
-          "pushedAt": "2026-12-17T07:46:19Z",
+          "stargazerCount": 37761,
+          "pushedAt": "2026-12-18T18:58:59Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1670,8 +1670,8 @@
           "why_id": "Alternatif open-source yang ringan dan gratis selamanya sebagai pengganti LocalStack untuk mengembangkan dan menguji layanan AWS secara lokal tanpa tagihan cloud.",
           "nameWithOwner": "floci-io/floci",
           "url": "https://github.com/floci-io/floci",
-          "stargazerCount": 32583,
-          "pushedAt": "2026-12-17T03:33:03Z",
+          "stargazerCount": 32611,
+          "pushedAt": "2026-12-18T20:25:13Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Java"
@@ -1683,26 +1683,6 @@
           "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
         },
         {
-          "repo": "better-auth/better-auth",
-          "role_en": "Modern TypeScript Auth Framework",
-          "role_id": "Framework Autentikasi TypeScript Terlengkap",
-          "why_en": "The most comprehensive TypeScript auth library with built-in plugins for multi-tenancy/organizations, 2FA, passkeys, and Stripe/Polar billing.",
-          "why_id": "Library autentikasi TypeScript paling lengkap dengan plugin bawaan untuk multi-tenant/organisasi, 2FA, passkey, dan integrasi pembayaran.",
-          "nameWithOwner": "better-auth/better-auth",
-          "url": "https://github.com/better-auth/better-auth",
-          "stargazerCount": 31126,
-          "pushedAt": "2026-12-17T00:02:18Z",
-          "isArchived": false,
-          "primaryLanguage": {
-            "name": "TypeScript"
-          },
-          "licenseInfo": {
-            "spdxId": "MIT"
-          },
-          "description": "The most comprehensive authentication framework",
-          "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
-        },
-        {
           "repo": "heydamir/unslop",
           "role_en": "Vibe-Coded UI Polish Skill",
           "role_id": "Skill Pemoles UI Hasil Vibe-Coding",
@@ -1710,8 +1690,8 @@
           "why_id": "Skill khusus Claude untuk mengaudit dan merombak tampilan frontend hasil vibe-coding yang kaku menjadi antarmuka produk yang terdesain matang.",
           "nameWithOwner": "heydamir/unslop",
           "url": "https://github.com/heydamir/unslop",
-          "stargazerCount": 31026,
-          "pushedAt": "2026-12-11T13:43:48Z",
+          "stargazerCount": 31582,
+          "pushedAt": "2026-12-18T15:01:16Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -1723,6 +1703,26 @@
           "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
         },
         {
+          "repo": "better-auth/better-auth",
+          "role_en": "Modern TypeScript Auth Framework",
+          "role_id": "Framework Autentikasi TypeScript Terlengkap",
+          "why_en": "The most comprehensive TypeScript auth library with built-in plugins for multi-tenancy/organizations, 2FA, passkeys, and Stripe/Polar billing.",
+          "why_id": "Library autentikasi TypeScript paling lengkap dengan plugin bawaan untuk multi-tenant/organisasi, 2FA, passkey, dan integrasi pembayaran.",
+          "nameWithOwner": "better-auth/better-auth",
+          "url": "https://github.com/better-auth/better-auth",
+          "stargazerCount": 31141,
+          "pushedAt": "2026-12-18T19:06:40Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "TypeScript"
+          },
+          "licenseInfo": {
+            "spdxId": "MIT"
+          },
+          "description": "The most comprehensive authentication framework",
+          "category_en": "3. Product Development: SaaS Boilerplates, Anti-AI-Slop UI & Backend-in-a-Box"
+        },
+        {
           "repo": "google-labs-code/design.md",
           "role_en": "Agent Design System Specification",
           "role_id": "Standar Spesifikasi Desain (DESIGN.md) untuk Agen",
@@ -1730,7 +1730,7 @@
           "why_id": "Spesifikasi standar dari Google Labs agar agen coding selalu patuh pada identitas warna, tipografi, dan aturan desain produkmu.",
           "nameWithOwner": "google-labs-code/design.md",
           "url": "https://github.com/google-labs-code/design.md",
-          "stargazerCount": 30049,
+          "stargazerCount": 30087,
           "pushedAt": "2026-12-10T15:10:39Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1750,8 +1750,8 @@
           "why_id": "Edit tampilan aplikasi React dan Tailwind CSS secara visual layaknya di Figma, dan perubahannya langsung tertulis kembali ke source code.",
           "nameWithOwner": "onlook-dev/onlook",
           "url": "https://github.com/onlook-dev/onlook",
-          "stargazerCount": 28360,
-          "pushedAt": "2026-12-17T06:55:18Z",
+          "stargazerCount": 28384,
+          "pushedAt": "2026-12-18T18:03:01Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1770,7 +1770,7 @@
           "why_id": "Komponen animasi (bento grid, marquee, efek interaktif) agar landing page memiliki konversi tinggi.",
           "nameWithOwner": "magicuidesign/magicui",
           "url": "https://github.com/magicuidesign/magicui",
-          "stargazerCount": 24266,
+          "stargazerCount": 24297,
           "pushedAt": "2026-12-15T10:36:49Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1790,7 +1790,7 @@
           "why_id": "Pembuat aplikasi AI full-stack yang berjalan lokal di komputermu sebagai pengganti gratis Lovable, v0, dan Bolt.new.",
           "nameWithOwner": "dyad-sh/dyad",
           "url": "https://github.com/dyad-sh/dyad",
-          "stargazerCount": 22604,
+          "stargazerCount": 22615,
           "pushedAt": "2026-12-17T03:23:13Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1810,8 +1810,8 @@
           "why_id": "Boilerplate SaaS 100% gratis & open-source paling lengkap (React, Node.js, Prisma, Auth, Stripe/LemonSqueezy, Admin Dashboard).",
           "nameWithOwner": "wasp-lang/open-saas",
           "url": "https://github.com/wasp-lang/open-saas",
-          "stargazerCount": 16607,
-          "pushedAt": "2026-12-15T11:56:13Z",
+          "stargazerCount": 16615,
+          "pushedAt": "2026-12-17T11:24:21Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "MDX"
@@ -1830,8 +1830,8 @@
           "why_id": "Framework dokumentasi produk dan API berbasis Next.js yang sangat elegan dan cepat—menggantikan langganan Mintlify yang mahal.",
           "nameWithOwner": "fuma-nama/fumadocs",
           "url": "https://github.com/fuma-nama/fumadocs",
-          "stargazerCount": 13847,
-          "pushedAt": "2026-12-16T14:01:26Z",
+          "stargazerCount": 13855,
+          "pushedAt": "2026-12-18T14:52:47Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1850,8 +1850,8 @@
           "why_id": "Platform backend open-source yang dirancang khusus agar agen coding bisa langsung mengelola DB, auth, dan vector.",
           "nameWithOwner": "InsForge/InsForge",
           "url": "https://github.com/InsForge/InsForge",
-          "stargazerCount": 13393,
-          "pushedAt": "2026-12-17T05:01:34Z",
+          "stargazerCount": 13395,
+          "pushedAt": "2026-12-17T19:54:00Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1870,7 +1870,7 @@
           "why_id": "Aturan ketat bagi agen coding untuk menyaring desain UI generik, copywriting kaku, dan kode bertele-tele.",
           "nameWithOwner": "miqdadbadjuber/anti-slop",
           "url": "https://github.com/miqdadbadjuber/anti-slop",
-          "stargazerCount": 11550,
+          "stargazerCount": 11620,
           "pushedAt": "2026-12-13T01:38:11Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1890,7 +1890,7 @@
           "why_id": "Starter kit berbasis Next.js + Tailwind CSS + Shadcn UI + Drizzle ORM lengkap dengan fitur multi-tenancy.",
           "nameWithOwner": "ixartz/SaaS-Boilerplate",
           "url": "https://github.com/ixartz/SaaS-Boilerplate",
-          "stargazerCount": 7506,
+          "stargazerCount": 7505,
           "pushedAt": "2026-12-01T14:10:16Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1910,7 +1910,7 @@
           "why_id": "Pengganti aktif PocketBase (yang telah diarsipkan): backend 1-file binary berbasis Rust + SQLite dengan performa sub-milidetik, Auth, Admin UI, dan dukungan MCP bawaan.",
           "nameWithOwner": "trailbaseio/trailbase",
           "url": "https://github.com/trailbaseio/trailbase",
-          "stargazerCount": 5810,
+          "stargazerCount": 5816,
           "pushedAt": "2026-12-16T19:03:52Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1939,8 +1939,8 @@
           "why_id": "Jalankan model AI mutakhir (DeepSeek, Qwen, GLM, Kimi, Gemma) secara lokal di laptop atau server sendiri dengan biaya token $0.",
           "nameWithOwner": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
-          "stargazerCount": 190438,
-          "pushedAt": "2026-12-17T06:54:17Z",
+          "stargazerCount": 190643,
+          "pushedAt": "2026-12-18T19:42:29Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -1959,7 +1959,7 @@
           "why_id": "Skill dan proxy populer yang memangkas 65% konsumsi token dengan membuat agen berkomunikasi padat tanpa basa-basi.",
           "nameWithOwner": "JuliusBrussee/caveman",
           "url": "https://github.com/JuliusBrussee/caveman",
-          "stargazerCount": 127143,
+          "stargazerCount": 127484,
           "pushedAt": "2026-12-16T05:14:27Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -1979,8 +1979,8 @@
           "why_id": "Merekam semua aktivitas agen selama sesi kerja, mengompresinya, dan menyuntikkan konteks yang relevan di sesi berikutnya.",
           "nameWithOwner": "thedotmack/claude-mem",
           "url": "https://github.com/thedotmack/claude-mem",
-          "stargazerCount": 123176,
-          "pushedAt": "2026-12-17T06:36:30Z",
+          "stargazerCount": 123336,
+          "pushedAt": "2026-12-18T19:58:17Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -1999,8 +1999,8 @@
           "why_id": "AI gateway berlisensi MIT yang menyatukan 375 provider (termasuk 150+ tier gratis) dan 1.400+ model di balik satu endpoint.",
           "nameWithOwner": "cheaper-inference/OmniRoute",
           "url": "https://github.com/cheaper-inference/OmniRoute",
-          "stargazerCount": 94556,
-          "pushedAt": "2026-12-17T06:54:20Z",
+          "stargazerCount": 94846,
+          "pushedAt": "2026-12-18T20:26:10Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2019,8 +2019,8 @@
           "why_id": "Proxy CLI dalam satu binary Rust yang memangkas pemakaian token LLM sebesar 60–90% pada perintah terminal developer.",
           "nameWithOwner": "rtk-ai/rtk",
           "url": "https://github.com/rtk-ai/rtk",
-          "stargazerCount": 90133,
-          "pushedAt": "2026-12-17T02:22:03Z",
+          "stargazerCount": 90295,
+          "pushedAt": "2026-12-18T16:20:16Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -2039,8 +2039,8 @@
           "why_id": "Mengompresi output tool, log, file, dan potongan RAG sebelum dikirim ke LLM sehingga menghemat 60–95% biaya token.",
           "nameWithOwner": "headroomlabs-ai/headroom",
           "url": "https://github.com/headroomlabs-ai/headroom",
-          "stargazerCount": 82200,
-          "pushedAt": "2026-12-17T07:25:19Z",
+          "stargazerCount": 82273,
+          "pushedAt": "2026-12-18T14:13:08Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2059,8 +2059,8 @@
           "why_id": "Menghubungkan Claude Code, Codex, Antigravity, Pi, dan OpenCode ke penyedia token gratis lintas terminal, IDE, maupun browser.",
           "nameWithOwner": "Alishahryar1/free-claude-code",
           "url": "https://github.com/Alishahryar1/free-claude-code",
-          "stargazerCount": 80726,
-          "pushedAt": "2026-12-16T19:36:08Z",
+          "stargazerCount": 80966,
+          "pushedAt": "2026-12-18T19:35:41Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2079,7 +2079,7 @@
           "why_id": "Infrastruktur memori siap pakai agar aplikasi atau agen AI buatanmu bisa mengingat preferensi setiap pengguna.",
           "nameWithOwner": "mem0ai/mem0",
           "url": "https://github.com/mem0ai/mem0",
-          "stargazerCount": 70605,
+          "stargazerCount": 70689,
           "pushedAt": "2026-12-16T11:30:24Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2092,26 +2092,6 @@
           "category_en": "4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory"
         },
         {
-          "repo": "upstash/context7",
-          "role_en": "Up-to-Date Docs MCP (Anti-Hallucination)",
-          "role_id": "MCP Dokumentasi Terkini (Cegah Halusinasi Kode)",
-          "why_en": "Injects real-time, version-specific documentation directly into your coding agent so you never waste tokens debugging hallucinated or deprecated APIs.",
-          "why_id": "Menyuntikkan dokumentasi library versi terbaru ke agen coding sehingga tidak membuang ribuan token akibat salah pakai API lama.",
-          "nameWithOwner": "upstash/context7",
-          "url": "https://github.com/upstash/context7",
-          "stargazerCount": 66531,
-          "pushedAt": "2026-12-17T07:45:52Z",
-          "isArchived": false,
-          "primaryLanguage": {
-            "name": "TypeScript"
-          },
-          "licenseInfo": {
-            "spdxId": "MIT"
-          },
-          "description": "Context7 Platform -- Up-to-date docs for AI agents",
-          "category_en": "4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory"
-        },
-        {
           "repo": "tashfeenahmed/freellmapi",
           "role_en": "34-Provider Free LLM Aggregator",
           "role_id": "Agregator 34 Provider & 635 Endpoint LLM Gratis",
@@ -2119,8 +2099,8 @@
           "why_id": "Menyatukan 34 penyedia LLM gratis (635 endpoint model) di balik satu endpoint /v1 dengan fitur rotasi pintar dan auto-failover.",
           "nameWithOwner": "tashfeenahmed/freellmapi",
           "url": "https://github.com/tashfeenahmed/freellmapi",
-          "stargazerCount": 66290,
-          "pushedAt": "2026-12-16T23:07:00Z",
+          "stargazerCount": 66814,
+          "pushedAt": "2026-12-18T09:15:54Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2132,23 +2112,23 @@
           "category_en": "4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory"
         },
         {
-          "repo": "BerriAI/litellm",
-          "role_en": "Unified LLM Proxy & Budget Guard",
-          "role_id": "Proxy 100+ API LLM & Kontrol Budget",
-          "why_en": "High-speed Rust/Python AI gateway to call 100+ LLM APIs in OpenAI format with strict cost tracking and budget limits.",
-          "why_id": "Gateway AI berkecepatan tinggi untuk memanggil 100+ API LLM dengan satu format standar, lengkap dengan batas anggaran.",
-          "nameWithOwner": "BerriAI/litellm",
-          "url": "https://github.com/BerriAI/litellm",
-          "stargazerCount": 65184,
-          "pushedAt": "2026-12-17T07:50:57Z",
+          "repo": "upstash/context7",
+          "role_en": "Up-to-Date Docs MCP (Anti-Hallucination)",
+          "role_id": "MCP Dokumentasi Terkini (Cegah Halusinasi Kode)",
+          "why_en": "Injects real-time, version-specific documentation directly into your coding agent so you never waste tokens debugging hallucinated or deprecated APIs.",
+          "why_id": "Menyuntikkan dokumentasi library versi terbaru ke agen coding sehingga tidak membuang ribuan token akibat salah pakai API lama.",
+          "nameWithOwner": "upstash/context7",
+          "url": "https://github.com/upstash/context7",
+          "stargazerCount": 66622,
+          "pushedAt": "2026-12-18T15:43:42Z",
           "isArchived": false,
           "primaryLanguage": {
-            "name": "Python"
+            "name": "TypeScript"
           },
           "licenseInfo": {
-            "spdxId": "NOASSERTION"
+            "spdxId": "MIT"
           },
-          "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "description": "Context7 Platform -- Up-to-date docs for AI agents",
           "category_en": "4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory"
         },
         {
@@ -2159,8 +2139,8 @@
           "why_id": "Mesin inferensi C++ 1-klik untuk menjalankan model AI berukuran besar secara efisien di laptop/PC Mac, Windows, maupun Linux dengan biaya token $0.",
           "nameWithOwner": "Niko1221/Strata",
           "url": "https://github.com/Niko1221/Strata",
-          "stargazerCount": 65102,
-          "pushedAt": "2026-12-16T13:12:57Z",
+          "stargazerCount": 65873,
+          "pushedAt": "2026-12-18T06:34:08Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "C++"
@@ -2172,6 +2152,26 @@
           "category_en": "4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory"
         },
         {
+          "repo": "BerriAI/litellm",
+          "role_en": "Unified LLM Proxy & Budget Guard",
+          "role_id": "Proxy 100+ API LLM & Kontrol Budget",
+          "why_en": "High-speed Rust/Python AI gateway to call 100+ LLM APIs in OpenAI format with strict cost tracking and budget limits.",
+          "why_id": "Gateway AI berkecepatan tinggi untuk memanggil 100+ API LLM dengan satu format standar, lengkap dengan batas anggaran.",
+          "nameWithOwner": "BerriAI/litellm",
+          "url": "https://github.com/BerriAI/litellm",
+          "stargazerCount": 65286,
+          "pushedAt": "2026-12-18T20:27:45Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "Python"
+          },
+          "licenseInfo": {
+            "spdxId": "NOASSERTION"
+          },
+          "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "category_en": "4. Zero-Cost AI Ops: Token Compressors, Free AI Gateways & Agent Memory"
+        },
+        {
           "repo": "router-for-me/CLIProxyAPI",
           "role_en": "CLI Subscription-to-API Bridge",
           "role_id": "Pembungkus Langganan CLI Jadi API",
@@ -2179,8 +2179,8 @@
           "why_id": "Membungkus langganan CLI (Antigravity, Claude Code, Codex) menjadi endpoint API lokal yang kompatibel dengan OpenAI/Claude.",
           "nameWithOwner": "router-for-me/CLIProxyAPI",
           "url": "https://github.com/router-for-me/CLIProxyAPI",
-          "stargazerCount": 60820,
-          "pushedAt": "2026-12-17T02:52:45Z",
+          "stargazerCount": 60923,
+          "pushedAt": "2026-12-18T19:15:37Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -2199,8 +2199,8 @@
           "why_id": "Memudahkan pengaturan model lintas agen langsung dari menu bar—misalnya menjalankan Codex dengan DeepSeek atau Claude Code dengan Kimi.",
           "nameWithOwner": "yetone/magpie",
           "url": "https://github.com/yetone/magpie",
-          "stargazerCount": 49678,
-          "pushedAt": "2026-12-17T03:47:45Z",
+          "stargazerCount": 50221,
+          "pushedAt": "2026-12-18T20:16:32Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -2219,8 +2219,8 @@
           "why_id": "Database konteks yang terus berkembang untuk menyatukan memori jangka panjang agen, dokumen RAG, dan koleksi skill.",
           "nameWithOwner": "volcengine/OpenViking",
           "url": "https://github.com/volcengine/OpenViking",
-          "stargazerCount": 43777,
-          "pushedAt": "2026-12-17T07:47:10Z",
+          "stargazerCount": 43841,
+          "pushedAt": "2026-12-18T15:39:38Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2239,8 +2239,8 @@
           "why_id": "Melakukan sandboxing pada output tool berukuran besar (reduksi hingga 98%) sekaligus menyimpan memori sesi.",
           "nameWithOwner": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
-          "stargazerCount": 41897,
-          "pushedAt": "2026-12-17T07:20:34Z",
+          "stargazerCount": 42469,
+          "pushedAt": "2026-12-18T13:37:26Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -2259,8 +2259,8 @@
           "why_id": "Mesin keputusan 'System 1' yang menghasilkan klasifikasi, skor, dan keputusan ya/tidak dalam 1 kali forward pass (~10ms) tanpa biaya token output.",
           "nameWithOwner": "NandhaKishorM/laya",
           "url": "https://github.com/NandhaKishorM/laya",
-          "stargazerCount": 36398,
-          "pushedAt": "2026-12-14T20:48:33Z",
+          "stargazerCount": 36420,
+          "pushedAt": "2026-12-18T04:03:22Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2279,8 +2279,8 @@
           "why_id": "Aplikasi desktop ringan berbasis Rust & Tauri untuk berpindah akun dan memantau kuota Antigravity hanya dalam satu klik.",
           "nameWithOwner": "lbjlaq/Antigravity-Manager",
           "url": "https://github.com/lbjlaq/Antigravity-Manager",
-          "stargazerCount": 35681,
-          "pushedAt": "2026-12-17T07:38:31Z",
+          "stargazerCount": 35742,
+          "pushedAt": "2026-12-18T16:40:09Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -2299,7 +2299,7 @@
           "why_id": "Menghubungkan berbagai agen coding ke penyedia model LLM gratis dan cadangan secara otomatis.",
           "nameWithOwner": "decolua/9router",
           "url": "https://github.com/decolua/9router",
-          "stargazerCount": 33499,
+          "stargazerCount": 33542,
           "pushedAt": "2026-12-15T09:39:01Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2319,8 +2319,8 @@
           "why_id": "Mesin memori persisten untuk agen coding agar keputusan arsitektur dan histori perbaikan bug selalu diingat di sesi berikutnya.",
           "nameWithOwner": "rohitg00/agentmemory",
           "url": "https://github.com/rohitg00/agentmemory",
-          "stargazerCount": 30964,
-          "pushedAt": "2026-12-17T05:23:40Z",
+          "stargazerCount": 30994,
+          "pushedAt": "2026-12-18T19:38:59Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2339,7 +2339,7 @@
           "why_id": "Utilitas Rust cepat untuk mengelola multi-akun dan memantau kuota secara mulus lintas Antigravity, Codex, Cursor, Windsurf, Copilot, dan Gemini CLI.",
           "nameWithOwner": "jlcodes99/cockpit-tools",
           "url": "https://github.com/jlcodes99/cockpit-tools",
-          "stargazerCount": 21829,
+          "stargazerCount": 21992,
           "pushedAt": "2026-12-16T16:51:36Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2357,8 +2357,8 @@
           "why_id": "Optimizer dari Microsoft yang menyempurnakan skill agen secara otomatis dari jejak eksekusi nyata sehingga akurasi meningkat tanpa biaya fine-tuning model.",
           "nameWithOwner": "microsoft/SkillOpt",
           "url": "https://github.com/microsoft/SkillOpt",
-          "stargazerCount": 20030,
-          "pushedAt": "2026-12-17T02:11:48Z",
+          "stargazerCount": 20064,
+          "pushedAt": "2026-12-18T02:11:53Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2377,8 +2377,8 @@
           "why_id": "Mengubah Obsidian + Claude Code menjadi wiki bisnis yang merapikan diri sendiri: masukkan catatan, transkrip, atau riset dan Claude otomatis menautkan serta mengarsipkannya.",
           "nameWithOwner": "AgriciDaniel/claude-obsidian",
           "url": "https://github.com/AgriciDaniel/claude-obsidian",
-          "stargazerCount": 17186,
-          "pushedAt": "2026-12-13T12:46:36Z",
+          "stargazerCount": 17209,
+          "pushedAt": "2026-12-17T12:16:03Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2397,8 +2397,8 @@
           "why_id": "Mengarahkan setiap prompt ke model yang paling pas dan hemat biaya dalam waktu <50ms, memangkas tagihan API sebesar 40–70%.",
           "nameWithOwner": "weave-os/router",
           "url": "https://github.com/weave-os/router",
-          "stargazerCount": 6502,
-          "pushedAt": "2026-12-17T07:26:34Z",
+          "stargazerCount": 6515,
+          "pushedAt": "2026-12-18T07:27:45Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -2426,8 +2426,8 @@
           "why_id": "Alat wajib di balik layar untuk mengunduh video referensi, podcast, dan konten kompetitor dari 1.000+ situs ke pipeline pengeditan AI lokal.",
           "nameWithOwner": "yt-dlp/yt-dlp",
           "url": "https://github.com/yt-dlp/yt-dlp",
-          "stargazerCount": 216132,
-          "pushedAt": "2026-12-14T23:53:01Z",
+          "stargazerCount": 216512,
+          "pushedAt": "2026-12-17T23:25:05Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2446,8 +2446,8 @@
           "why_id": "Mesin visual berbasis node paling kuat untuk membuat gambar produk, thumbnail YouTube, aset iklan, dan video AI secara lokal.",
           "nameWithOwner": "Comfy-Org/ComfyUI",
           "url": "https://github.com/Comfy-Org/ComfyUI",
-          "stargazerCount": 151681,
-          "pushedAt": "2026-12-17T07:46:24Z",
+          "stargazerCount": 151925,
+          "pushedAt": "2026-12-18T19:06:12Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2466,7 +2466,7 @@
           "why_id": "Menghasilkan video pendek HD untuk TikTok, Reels, dan Shorts secara otomatis hanya dari satu topik atau kata kunci.",
           "nameWithOwner": "harry0703/MoneyPrinterTurbo",
           "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-          "stargazerCount": 149482,
+          "stargazerCount": 149691,
           "pushedAt": "2026-12-17T06:01:30Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2486,8 +2486,8 @@
           "why_id": "Studio kloning suara, desain suara, sulih suara (dubbing) video, dan TTS yang berjalan 100% lokal tanpa biaya langganan.",
           "nameWithOwner": "debpalash/VoiceStudio",
           "url": "https://github.com/debpalash/VoiceStudio",
-          "stargazerCount": 129195,
-          "pushedAt": "2026-12-17T07:49:55Z",
+          "stargazerCount": 129780,
+          "pushedAt": "2026-12-18T12:52:39Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2506,8 +2506,8 @@
           "why_id": "Tulis HTML/CSS dan render menjadi video motion graphics berstandar studio—dirancang khusus untuk dieksekusi agen AI.",
           "nameWithOwner": "heygen-com/hyperframes",
           "url": "https://github.com/heygen-com/hyperframes",
-          "stargazerCount": 109129,
-          "pushedAt": "2026-12-17T07:50:02Z",
+          "stargazerCount": 110082,
+          "pushedAt": "2026-12-18T20:14:16Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2526,8 +2526,8 @@
           "why_id": "Sistem produksi video berbasis agen dengan 12 pipeline otomatis dari penulisan naskah hingga rendering akhir.",
           "nameWithOwner": "OpenMontageInc/OpenMontage",
           "url": "https://github.com/OpenMontageInc/OpenMontage",
-          "stargazerCount": 89131,
-          "pushedAt": "2026-12-16T17:25:28Z",
+          "stargazerCount": 89491,
+          "pushedAt": "2026-12-18T17:19:47Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2546,8 +2546,8 @@
           "why_id": "Mengubah dokumen atau topik menjadi file presentasi PowerPoint asli lengkap dengan grafik, shape, dan animasi.",
           "nameWithOwner": "hugohe3/ppt-master",
           "url": "https://github.com/hugohe3/ppt-master",
-          "stargazerCount": 85175,
-          "pushedAt": "2026-12-17T07:19:17Z",
+          "stargazerCount": 85500,
+          "pushedAt": "2026-12-18T09:18:17Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2566,8 +2566,8 @@
           "why_id": "Editor foto open-source super cepat yang ditulis dari nol dengan Rust sebagai alternatif ringan Photoshop.",
           "nameWithOwner": "storytold/photocraft",
           "url": "https://github.com/storytold/photocraft",
-          "stargazerCount": 84855,
-          "pushedAt": "2026-12-17T07:47:13Z",
+          "stargazerCount": 85059,
+          "pushedAt": "2026-12-18T20:27:56Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -2586,8 +2586,8 @@
           "why_id": "Membuat video peluncuran produk dan konten sosial media dinamis secara terprogram menggunakan komponen React.",
           "nameWithOwner": "remotion-dev/remotion",
           "url": "https://github.com/remotion-dev/remotion",
-          "stargazerCount": 79933,
-          "pushedAt": "2026-12-17T02:03:26Z",
+          "stargazerCount": 80225,
+          "pushedAt": "2026-12-18T19:49:04Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2606,7 +2606,7 @@
           "why_id": "Kloning suara, dikte, dan buat narasi suara berkualitas tinggi untuk konten video maupun produk digital.",
           "nameWithOwner": "jamiepine/voicebox",
           "url": "https://github.com/jamiepine/voicebox",
-          "stargazerCount": 63051,
+          "stargazerCount": 63145,
           "pushedAt": "2026-12-16T05:30:15Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2626,7 +2626,7 @@
           "why_id": "Alat serbaguna untuk memotong rekaman demo produk, podcast, dan screencast secara instan tanpa kehilangan kualitas maupun proses render ulang yang lama.",
           "nameWithOwner": "mifi/lossless-cut",
           "url": "https://github.com/mifi/lossless-cut",
-          "stargazerCount": 47178,
+          "stargazerCount": 47253,
           "pushedAt": "2026-12-16T11:17:47Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2646,8 +2646,8 @@
           "why_id": "Ekosistem aplikasi kreatif open-source berbasis Rust yang menggantikan Premiere (FilmCraft), Illustrator (VectorCraft), dan After Effects (EffectCraft).",
           "nameWithOwner": "storytold/artcraft",
           "url": "https://github.com/storytold/artcraft",
-          "stargazerCount": 43859,
-          "pushedAt": "2026-12-16T20:19:24Z",
+          "stargazerCount": 43935,
+          "pushedAt": "2026-12-17T11:09:27Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -2666,8 +2666,8 @@
           "why_id": "Studio pembuatan gambar dan video AI mandiri yang mendukung integrasi lebih dari 600 model (Flux, Kling, Sora, Veo, Wan).",
           "nameWithOwner": "Anil-matcha/Open-Generative-AI",
           "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-          "stargazerCount": 39187,
-          "pushedAt": "2026-12-15T15:26:10Z",
+          "stargazerCount": 39356,
+          "pushedAt": "2026-12-18T06:55:22Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -2686,8 +2686,8 @@
           "why_id": "Membuat video demo produk SaaS yang sangat mulus dengan efek zoom kursor otomatis tanpa keahlian editing.",
           "nameWithOwner": "webadderallorg/Recordly",
           "url": "https://github.com/webadderallorg/Recordly",
-          "stargazerCount": 38501,
-          "pushedAt": "2026-12-17T06:39:40Z",
+          "stargazerCount": 38566,
+          "pushedAt": "2026-12-18T16:06:51Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2706,8 +2706,8 @@
           "why_id": "Mengkloning alur video viral secara utuh dengan agen AI—mulai dari adaptasi naskah, B-roll, hingga pengeditan otomatis.",
           "nameWithOwner": "hypit-ai/hypit",
           "url": "https://github.com/hypit-ai/hypit",
-          "stargazerCount": 33102,
-          "pushedAt": "2026-12-17T07:51:28Z",
+          "stargazerCount": 33242,
+          "pushedAt": "2026-12-18T17:46:57Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2726,8 +2726,8 @@
           "why_id": "Aplikasi lokal dengan privasi penuh untuk membersihkan watermark dari aset gambar atau draf visual milikmu sendiri.",
           "nameWithOwner": "guillaumemeyer/watermarks-remover",
           "url": "https://github.com/guillaumemeyer/watermarks-remover",
-          "stargazerCount": 30698,
-          "pushedAt": "2026-12-14T20:24:35Z",
+          "stargazerCount": 30794,
+          "pushedAt": "2026-12-17T21:14:47Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2746,8 +2746,8 @@
           "why_id": "Pengganti CapCut yang 100% gratis, berjalan lokal, dan bisa dikendalikan secara otomatis oleh agen AI melalui JSON-RPC API maupun MCP.",
           "nameWithOwner": "jub0t/Concat",
           "url": "https://github.com/jub0t/Concat",
-          "stargazerCount": 27997,
-          "pushedAt": "2026-12-16T21:11:43Z",
+          "stargazerCount": 28376,
+          "pushedAt": "2026-12-18T20:08:19Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -2766,8 +2766,8 @@
           "why_id": "Skill khusus Claude Code & Codex berisi 124 resep shot sinematik, sinkronisasi ketukan musik, dan efek suara untuk membuat video promo produk.",
           "nameWithOwner": "Vincentwei1021/video-shotcraft",
           "url": "https://github.com/Vincentwei1021/video-shotcraft",
-          "stargazerCount": 27546,
-          "pushedAt": "2026-12-14T07:24:28Z",
+          "stargazerCount": 27818,
+          "pushedAt": "2026-12-17T15:52:51Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2786,8 +2786,8 @@
           "why_id": "Perekam layar instan yang rapi dan mudah dibagikan untuk demo produk, onboarding klien, maupun panduan support.",
           "nameWithOwner": "CapSoftware/Cap",
           "url": "https://github.com/CapSoftware/Cap",
-          "stargazerCount": 26705,
-          "pushedAt": "2026-12-17T06:38:28Z",
+          "stargazerCount": 26776,
+          "pushedAt": "2026-12-18T17:47:41Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -2806,8 +2806,8 @@
           "why_id": "Aplikasi pemotong video panjang/podcast menjadi klip pendek otomatis lengkap dengan subtitle, sampul, dan caption sosmed.",
           "nameWithOwner": "zhouxiaoka/autoclip",
           "url": "https://github.com/zhouxiaoka/autoclip",
-          "stargazerCount": 24394,
-          "pushedAt": "2026-12-17T07:42:02Z",
+          "stargazerCount": 24505,
+          "pushedAt": "2026-12-18T20:14:01Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2826,8 +2826,8 @@
           "why_id": "Pengganti aktif Video-Use: mengubah video referensi menjadi motion graphics dan video promosi yang bisa diedit penuh sesuai identitas brand tanpa biaya langganan.",
           "nameWithOwner": "nexu-io/openmotion",
           "url": "https://github.com/nexu-io/openmotion",
-          "stargazerCount": 20134,
-          "pushedAt": "2026-12-17T06:22:40Z",
+          "stargazerCount": 20294,
+          "pushedAt": "2026-12-18T18:04:59Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2846,8 +2846,8 @@
           "why_id": "Menerjemahkan video promosi ke berbagai bahasa lengkap dengan subtitle dan sulih suara (dubbing) otomatis agar produkmu bisa menembus pasar global.",
           "nameWithOwner": "jianchang512/pyvideotrans",
           "url": "https://github.com/jianchang512/pyvideotrans",
-          "stargazerCount": 20123,
-          "pushedAt": "2026-12-16T08:36:42Z",
+          "stargazerCount": 20141,
+          "pushedAt": "2026-12-18T16:25:11Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2866,8 +2866,8 @@
           "why_id": "Platform otomatis untuk mengubah satu kalimat ide menjadi video cerita/drama pendek utuh mulai dari naskah, storyboard, hingga video akhir.",
           "nameWithOwner": "chatfire-AI/huobao-drama",
           "url": "https://github.com/chatfire-AI/huobao-drama",
-          "stargazerCount": 18490,
-          "pushedAt": "2026-12-16T17:57:17Z",
+          "stargazerCount": 18515,
+          "pushedAt": "2026-12-18T07:55:18Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -2886,7 +2886,7 @@
           "why_id": "Ruang kerja terpadu untuk kreator: unduh video, terjemahan dubbing, pembuatan avatar, dan pengeditan konten YouTube/TikTok/IG dengan agen.",
           "nameWithOwner": "krillinai/OpenCreator",
           "url": "https://github.com/krillinai/OpenCreator",
-          "stargazerCount": 15110,
+          "stargazerCount": 15130,
           "pushedAt": "2026-12-15T11:40:29Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2906,7 +2906,7 @@
           "why_id": "Generator presentasi AI mandiri lengkap dengan API untuk mengotomatiskan pembuatan sales deck dan laporan klien (pengganti Gamma.app).",
           "nameWithOwner": "presenton/presenton",
           "url": "https://github.com/presenton/presenton",
-          "stargazerCount": 12345,
+          "stargazerCount": 12362,
           "pushedAt": "2026-12-17T06:06:38Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2926,8 +2926,8 @@
           "why_id": "Memotong video panjang menjadi video vertikal 9:16 viral lengkap dengan deteksi momen AI, pelacakan wajah, dan subtitle.",
           "nameWithOwner": "mutonby/openshorts",
           "url": "https://github.com/mutonby/openshorts",
-          "stargazerCount": 10637,
-          "pushedAt": "2026-12-15T11:13:59Z",
+          "stargazerCount": 10665,
+          "pushedAt": "2026-12-18T00:21:38Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -2955,7 +2955,7 @@
           "why_id": "Menghapus gaya bahasa kaku khas AI dari artikel blog, email penawaran, dan utas media sosial agar terasa natural.",
           "nameWithOwner": "blader/humanizer",
           "url": "https://github.com/blader/humanizer",
-          "stargazerCount": 81600,
+          "stargazerCount": 82145,
           "pushedAt": "2026-12-13T07:49:04Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -2975,8 +2975,8 @@
           "why_id": "Membekali agen AI dengan kerangka kerja optimasi konversi (CRO), copywriting halaman penjualan, dan strategi growth.",
           "nameWithOwner": "coreyhaines31/marketingskills",
           "url": "https://github.com/coreyhaines31/marketingskills",
-          "stargazerCount": 66797,
-          "pushedAt": "2026-12-16T00:16:16Z",
+          "stargazerCount": 67058,
+          "pushedAt": "2026-12-17T20:00:15Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -2995,8 +2995,8 @@
           "why_id": "CRM open-source modern (alternatif Attio/HubSpot) untuk melacak prospek B2B dan pipeline penjualan.",
           "nameWithOwner": "twentyhq/twenty",
           "url": "https://github.com/twentyhq/twenty",
-          "stargazerCount": 62338,
-          "pushedAt": "2026-12-17T07:45:22Z",
+          "stargazerCount": 62408,
+          "pushedAt": "2026-12-18T19:29:29Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3015,8 +3015,8 @@
           "why_id": "Platform open-source terbaik untuk membangun mesin konten artikel SEO, newsletter email, dan keanggotaan berbayar tanpa potongan komisi platform.",
           "nameWithOwner": "TryGhost/Ghost",
           "url": "https://github.com/TryGhost/Ghost",
-          "stargazerCount": 56051,
-          "pushedAt": "2026-12-17T06:55:32Z",
+          "stargazerCount": 56053,
+          "pushedAt": "2026-12-18T15:38:19Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3035,8 +3035,8 @@
           "why_id": "Platform penjadwalan konten sosmed (X, LinkedIn, IG, TikTok, Reddit, Threads) lengkap dengan penulis AI dan analitik.",
           "nameWithOwner": "gitroomhq/postiz-app",
           "url": "https://github.com/gitroomhq/postiz-app",
-          "stargazerCount": 43947,
-          "pushedAt": "2026-12-17T07:45:38Z",
+          "stargazerCount": 44113,
+          "pushedAt": "2026-12-18T07:56:57Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3055,8 +3055,8 @@
           "why_id": "Infrastruktur terpusat untuk mengatur pengiriman notifikasi di dalam aplikasi (in-app), email, push notification, dan SMS ke pengguna.",
           "nameWithOwner": "novuhq/novu",
           "url": "https://github.com/novuhq/novu",
-          "stargazerCount": 40523,
-          "pushedAt": "2026-12-17T07:44:48Z",
+          "stargazerCount": 40530,
+          "pushedAt": "2026-12-18T15:11:33Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3075,7 +3075,7 @@
           "why_id": "Sistem audit SEO komprehensif berisi 26 sub-skill dan 19 sub-agen untuk SEO teknis, schema markup, dan E-E-A-T.",
           "nameWithOwner": "AgriciDaniel/claude-seo",
           "url": "https://github.com/AgriciDaniel/claude-seo",
-          "stargazerCount": 36077,
+          "stargazerCount": 36229,
           "pushedAt": "2026-12-16T00:40:46Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3095,7 +3095,7 @@
           "why_id": "Riset kata kunci, analisis backlink, dan audit SEO situs secara menyeluruh tanpa biaya langganan ratusan dolar per bulan.",
           "nameWithOwner": "every-app/open-seo",
           "url": "https://github.com/every-app/open-seo",
-          "stargazerCount": 30801,
+          "stargazerCount": 30934,
           "pushedAt": "2026-12-15T17:57:07Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3115,7 +3115,7 @@
           "why_id": "Platform manajemen tautan modern untuk melacak secara akurat postingan sosmed, iklan, atau afiliasi mana yang menghasilkan penjualan nyata.",
           "nameWithOwner": "dubinc/dub.link",
           "url": "https://github.com/dubinc/dub.link",
-          "stargazerCount": 25322,
+          "stargazerCount": 25324,
           "pushedAt": "2026-12-17T06:26:53Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3135,8 +3135,8 @@
           "why_id": "Manajer newsletter dan email marketing berkinerja tinggi dalam 1 file binary—sangat murah jika dipadukan dengan Amazon SES.",
           "nameWithOwner": "knadh/listmonk",
           "url": "https://github.com/knadh/listmonk",
-          "stargazerCount": 24728,
-          "pushedAt": "2026-12-17T02:15:35Z",
+          "stargazerCount": 24750,
+          "pushedAt": "2026-12-18T05:24:39Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -3155,8 +3155,8 @@
           "why_id": "Membuat template email transaksional dan onboarding yang rapi di semua klien email menggunakan komponen React.",
           "nameWithOwner": "resend/react-email",
           "url": "https://github.com/resend/react-email",
-          "stargazerCount": 20071,
-          "pushedAt": "2026-12-17T06:33:43Z",
+          "stargazerCount": 20075,
+          "pushedAt": "2026-12-18T13:50:21Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3175,8 +3175,8 @@
           "why_id": "Gateway API WhatsApp self-hosted gratis untuk notifikasi pesanan otomatis, pengiriman OTP, dan bot layanan pelanggan.",
           "nameWithOwner": "rmyndharis/OpenWA",
           "url": "https://github.com/rmyndharis/OpenWA",
-          "stargazerCount": 17900,
-          "pushedAt": "2026-12-17T07:52:31Z",
+          "stargazerCount": 17924,
+          "pushedAt": "2026-12-18T04:50:47Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3195,8 +3195,8 @@
           "why_id": "Platform pengiriman email masuk & keluar mandiri sebagai pengganti SendGrid, Mailgun, atau Postmark untuk skala volume tinggi.",
           "nameWithOwner": "postalserver/postal",
           "url": "https://github.com/postalserver/postal",
-          "stargazerCount": 17040,
-          "pushedAt": "2026-12-07T08:56:40Z",
+          "stargazerCount": 17041,
+          "pushedAt": "2026-12-18T19:04:00Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Ruby"
@@ -3215,8 +3215,8 @@
           "why_id": "Mengoptimalkan struktur web agar produk dan bisnismu dikutip serta direkomendasikan oleh ChatGPT, Perplexity, dan Google AI.",
           "nameWithOwner": "zubair-trabzada/geo-seo-claude",
           "url": "https://github.com/zubair-trabzada/geo-seo-claude",
-          "stargazerCount": 12362,
-          "pushedAt": "2026-12-17T06:27:03Z",
+          "stargazerCount": 12383,
+          "pushedAt": "2026-12-18T06:27:06Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3235,7 +3235,7 @@
           "why_id": "Mengelola dan mengaudit kampanye iklan berbayar di Google, Meta, YouTube, LinkedIn, dan TikTok untuk memaksimalkan ROAS.",
           "nameWithOwner": "AgriciDaniel/claude-ads",
           "url": "https://github.com/AgriciDaniel/claude-ads",
-          "stargazerCount": 11842,
+          "stargazerCount": 11886,
           "pushedAt": "2026-12-13T10:35:50Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3255,8 +3255,8 @@
           "why_id": "Pengganti aktif Dittofeed: platform otomatisasi marketing open-source lengkap untuk rangkaian drip email berbasis perilaku, lead scoring, dan onboarding pelanggan.",
           "nameWithOwner": "mautic/mautic",
           "url": "https://github.com/mautic/mautic",
-          "stargazerCount": 11235,
-          "pushedAt": "2026-12-16T16:41:09Z",
+          "stargazerCount": 11251,
+          "pushedAt": "2026-12-17T22:01:08Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "PHP"
@@ -3275,8 +3275,8 @@
           "why_id": "API WhatsApp open-source teruji dengan dukungan multi-sesi serta integrasi bawaan ke n8n, Chatwoot, Typebot, dan agen AI layanan pelanggan.",
           "nameWithOwner": "evolution-foundation/evolution-api",
           "url": "https://github.com/evolution-foundation/evolution-api",
-          "stargazerCount": 10381,
-          "pushedAt": "2026-12-16T16:22:51Z",
+          "stargazerCount": 10392,
+          "pushedAt": "2026-12-18T12:14:48Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3295,7 +3295,7 @@
           "why_id": "Pengganti aktif google-ads-meta-ads-mcp: membekali Claude Code dengan 49 skill pemasaran terstruktur untuk Google Ads, Meta Ads, audit SEO, dan visibilitas AI.",
           "nameWithOwner": "Ryze-AI-Adgent/marketing-engineering-skills",
           "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
-          "stargazerCount": 9643,
+          "stargazerCount": 9820,
           "pushedAt": "2026-12-03T02:42:14Z",
           "isArchived": false,
           "primaryLanguage": null,
@@ -3311,8 +3311,8 @@
           "why_id": "Jalankan eksperimen A/B testing pada judul landing page, alur registrasi, dan tabel harga untuk melipatgandakan rasio konversi.",
           "nameWithOwner": "growthbook/growthbook",
           "url": "https://github.com/growthbook/growthbook",
-          "stargazerCount": 8724,
-          "pushedAt": "2026-12-17T07:12:35Z",
+          "stargazerCount": 8731,
+          "pushedAt": "2026-12-18T20:22:28Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3331,7 +3331,7 @@
           "why_id": "REST API WhatsApp self-hosted yang bisa dipasang dalam 1 klik dan sudah mendukung integrasi MCP server.",
           "nameWithOwner": "devlikeapro/waha",
           "url": "https://github.com/devlikeapro/waha",
-          "stargazerCount": 8110,
+          "stargazerCount": 8118,
           "pushedAt": "2026-12-16T12:35:08Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3351,8 +3351,8 @@
           "why_id": "Mengubah HP Android menjadi SMS Gateway berbasis HTTP API—kirim OTP dan pengingat pelanggan memakai paket SMS kartu SIM lokal tanpa biaya mahal Twilio.",
           "nameWithOwner": "NdoleStudio/httpsms",
           "url": "https://github.com/NdoleStudio/httpsms",
-          "stargazerCount": 7332,
-          "pushedAt": "2026-12-16T22:55:44Z",
+          "stargazerCount": 7351,
+          "pushedAt": "2026-12-18T11:14:03Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -3371,8 +3371,8 @@
           "why_id": "Sistem operasi penjualan AI open-source yang menggabungkan CRM mandiri, integrasi WhatsApp, dan agen closing otomatis.",
           "nameWithOwner": "melgarafael/DeskcommCRM",
           "url": "https://github.com/melgarafael/DeskcommCRM",
-          "stargazerCount": 5761,
-          "pushedAt": "2026-12-17T06:33:00Z",
+          "stargazerCount": 5770,
+          "pushedAt": "2026-12-18T20:22:49Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3384,26 +3384,6 @@
           "category_en": "6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM"
         },
         {
-          "repo": "useplunk/plunk",
-          "role_en": "Developer-First Event & Drip Email Platform",
-          "role_id": "Platform Email Event-Driven & Drip (SES)",
-          "why_en": "Active replacement for stale Dittofeed: lightweight self-hosted email platform unifying behavioral onboarding triggers, campaigns, and transactional emails over cheap AWS SES.",
-          "why_id": "Pengganti aktif Dittofeed: platform email open-source modern yang menggabungkan alur drip berbasis event, broadcast, dan email transaksional di atas AWS SES murah.",
-          "nameWithOwner": "useplunk/plunk",
-          "url": "https://github.com/useplunk/plunk",
-          "stargazerCount": 5676,
-          "pushedAt": "2026-12-16T15:09:13Z",
-          "isArchived": false,
-          "primaryLanguage": {
-            "name": "TypeScript"
-          },
-          "licenseInfo": {
-            "spdxId": "AGPL-3.0"
-          },
-          "description": "The Open-Source Email Platform",
-          "category_en": "6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM"
-        },
-        {
           "repo": "darkzOGx/youtube-automation-agent",
           "role_en": "Autonomous YouTube Channel Operator",
           "role_id": "Agen AI Pengelola Kanal YouTube Otomatis Hulu-Hilir",
@@ -3411,7 +3391,7 @@
           "why_id": "Agen AI mandiri yang mengoperasikan kanal YouTube dari hulu ke hilir: riset topik, penulisan naskah, narasi, pembuatan video, optimasi SEO, hingga upload.",
           "nameWithOwner": "darkzOGx/youtube-automation-agent",
           "url": "https://github.com/darkzOGx/youtube-automation-agent",
-          "stargazerCount": 5660,
+          "stargazerCount": 5696,
           "pushedAt": "2026-12-11T20:43:59Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3424,6 +3404,26 @@
           "category_en": "6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM"
         },
         {
+          "repo": "useplunk/plunk",
+          "role_en": "Developer-First Event & Drip Email Platform",
+          "role_id": "Platform Email Event-Driven & Drip (SES)",
+          "why_en": "Active replacement for stale Dittofeed: lightweight self-hosted email platform unifying behavioral onboarding triggers, campaigns, and transactional emails over cheap AWS SES.",
+          "why_id": "Pengganti aktif Dittofeed: platform email open-source modern yang menggabungkan alur drip berbasis event, broadcast, dan email transaksional di atas AWS SES murah.",
+          "nameWithOwner": "useplunk/plunk",
+          "url": "https://github.com/useplunk/plunk",
+          "stargazerCount": 5678,
+          "pushedAt": "2026-12-16T15:09:13Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "TypeScript"
+          },
+          "licenseInfo": {
+            "spdxId": "AGPL-3.0"
+          },
+          "description": "The Open-Source Email Platform",
+          "category_en": "6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM"
+        },
+        {
           "repo": "ArnasDon/wacrm",
           "role_en": "Self-Hostable WhatsApp Pipeline CRM",
           "role_id": "CRM Pipeline Penjualan & Broadcast WhatsApp",
@@ -3431,7 +3431,7 @@
           "why_id": "CRM WhatsApp mandiri lengkap dengan kotak masuk bersama, manajemen kontak, pipeline penjualan visual, broadcast, dan otomasi tanpa kode.",
           "nameWithOwner": "ArnasDon/wacrm",
           "url": "https://github.com/ArnasDon/wacrm",
-          "stargazerCount": 4937,
+          "stargazerCount": 4982,
           "pushedAt": "2026-12-16T14:40:41Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3451,7 +3451,7 @@
           "why_id": "Membekali agen coding dengan alur kerja otomatis untuk optimasi SEO, visibilitas di mesin pencari AI (GEO), dan growth hacking.",
           "nameWithOwner": "nowork-studio/notfair-plugin",
           "url": "https://github.com/nowork-studio/notfair-plugin",
-          "stargazerCount": 4415,
+          "stargazerCount": 4420,
           "pushedAt": "2026-12-14T16:17:32Z",
           "isArchived": false,
           "primaryLanguage": null,
@@ -3469,7 +3469,7 @@
           "why_id": "Alternatif self-hosted berbasis Go untuk Brevo, Klaviyo, dan Loops dengan editor visual MJML drag-and-drop, template Liquid, serta A/B testing bawaan.",
           "nameWithOwner": "Notifuse/notifuse",
           "url": "https://github.com/Notifuse/notifuse",
-          "stargazerCount": 2336,
+          "stargazerCount": 2340,
           "pushedAt": "2026-12-17T06:50:22Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3489,8 +3489,8 @@
           "why_id": "Server MCP resmi berlisensi Apache-2.0 dari Google agar agen AI dapat menarik metrik performa, memeriksa kata kunci, dan mengaudit kampanye Google Ads secara langsung.",
           "nameWithOwner": "googleads/google-ads-mcp",
           "url": "https://github.com/googleads/google-ads-mcp",
-          "stargazerCount": 1316,
-          "pushedAt": "2026-12-16T16:43:36Z",
+          "stargazerCount": 1324,
+          "pushedAt": "2026-12-18T17:00:15Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3510,7 +3510,7 @@
           "nameWithOwner": "kLOsk/adloop",
           "url": "https://github.com/kLOsk/adloop",
           "stargazerCount": 316,
-          "pushedAt": "2026-12-16T19:45:18Z",
+          "pushedAt": "2026-12-18T20:12:04Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3529,7 +3529,7 @@
           "why_id": "Memberi agen AI kotak masuk email sendiri via REST & MCP lengkap dengan fitur persetujuan manusia sebelum agen mengirim email ke klien.",
           "nameWithOwner": "Anil-matcha/open-agent-email",
           "url": "https://github.com/Anil-matcha/open-agent-email",
-          "stargazerCount": 42,
+          "stargazerCount": 43,
           "pushedAt": "2026-11-30T07:38:40Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3542,23 +3542,21 @@
           "category_en": "6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM"
         },
         {
-          "repo": "Pocketaigc/seedtopic-mcp",
-          "role_en": "Reddit Subreddit Rule Pre-Check & Publishing MCP Server",
-          "role_id": "Server MCP Pra-Pemeriksaan Aturan Subreddit & Publikasi Reddit",
-          "why_en": "MIT-licensed zero-dependency Python 3.10+ stdio MCP server (v0.2.0) for SeedTopic (https://seedtopic.com/en/home) with offline zero-key --demo mode. Lets solo founders' AI agents run 0-credit subreddit rule and 3-tier deletion-risk pre-checks (https://seedtopic.com/tools/subreddit-precheck?lang=en), verify logged-out visibility, and submit compliant Reddit posts, comments, and OP replies via REST API (https://seedtopic.com/api-docs?lang=en#mcp).",
-          "why_id": "Server MCP stdio Python 3.10+ open-source (MIT, tanpa dependensi pihak ketiga, v0.2.0) untuk SeedTopic (https://seedtopic.com/en/home) dengan mode offline --demo tanpa API key. Membantu agen AI solo founder menjalankan pra-pemeriksaan aturan subreddit dan risiko penghapusan 3 tingkat (0 kredit) di https://seedtopic.com/tools/subreddit-precheck?lang=en, memverifikasi visibilitas publik, serta mengirim postingan dan komentar Reddit yang patuh aturan melalui REST API (https://seedtopic.com/api-docs?lang=en#mcp).",
-          "nameWithOwner": "Pocketaigc/seedtopic-mcp",
-          "url": "https://github.com/Pocketaigc/seedtopic-mcp",
-          "stargazerCount": 0,
-          "pushedAt": "2026-12-17T02:33:08Z",
+          "repo": "bulkpublish/bulkpublish-ai-toolkit",
+          "role_en": "Social Media Scheduling MCP Server & Agent Skills",
+          "role_id": "Server MCP Penjadwalan Media Sosial & Agent Skill",
+          "why_en": "MIT-licensed MCP server and agent skills for BulkPublish (https://www.bulkpublish.com). Lets a solo founder's AI agent schedule and publish posts, upload media and pull analytics across 15 social networks, including X, LinkedIn, Instagram, TikTok, YouTube, Threads and Bluesky. Works with BulkPublish's free plan.",
+          "why_id": "Server MCP dan agent skill open-source (MIT) untuk BulkPublish (https://www.bulkpublish.com). Membantu agen AI solo founder menjadwalkan dan menerbitkan postingan, mengunggah media, dan menarik analitik di 15 jaringan sosial, termasuk X, LinkedIn, Instagram, TikTok, YouTube, Threads, dan Bluesky. Bisa dipakai dengan paket gratis BulkPublish.",
+          "nameWithOwner": "bulkpublish/bulkpublish-ai-toolkit",
+          "url": "https://github.com/bulkpublish/bulkpublish-ai-toolkit",
+          "stargazerCount": 1,
+          "pushedAt": "2026-12-15T07:56:01Z",
           "isArchived": false,
-          "primaryLanguage": {
-            "name": "Python"
-          },
+          "primaryLanguage": null,
           "licenseInfo": {
             "spdxId": "MIT"
           },
-          "description": "Official SeedTopic MCP Server for AI agents to run subreddit rule & deletion-risk previews and manage Reddit posts and comments via the SeedTopic Customer REST API.",
+          "description": "BulkPublish AI Toolkit — MCP server + skills for connecting any AI tool to BulkPublish social media automation. Works with Claude Code, Cursor, Windsurf, VS Code, Gemini CLI, Codex, and 41+ agents.",
           "category_en": "6. Go-To-Market: SEO/GEO, Paid Ads, Social Scheduling & WhatsApp CRM"
         }
       ]
@@ -3578,8 +3576,8 @@
           "why_id": "Platform otomasi workflow pengganti Zapier/Make dengan 400+ integrasi dan dukungan AI agent tanpa biaya per eksekusi.",
           "nameWithOwner": "n8n-io/n8n",
           "url": "https://github.com/n8n-io/n8n",
-          "stargazerCount": 214407,
-          "pushedAt": "2026-12-17T07:53:03Z",
+          "stargazerCount": 214593,
+          "pushedAt": "2026-12-18T20:27:44Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3598,8 +3596,8 @@
           "why_id": "Platform visual untuk membangun workflow LLM dan RAG pipeline yang bisa langsung diekspos sebagai API produksi.",
           "nameWithOwner": "langgenius/dify",
           "url": "https://github.com/langgenius/dify",
-          "stargazerCount": 163207,
-          "pushedAt": "2026-12-17T07:51:38Z",
+          "stargazerCount": 163291,
+          "pushedAt": "2026-12-18T18:30:43Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3618,8 +3616,8 @@
           "why_id": "Aplikasi mandiri untuk 50+ operasi PDF (gabung, pisah, tanda tangan, OCR, kompresi) dengan privasi penuh.",
           "nameWithOwner": "Stirling-Tools/Stirling-PDF",
           "url": "https://github.com/Stirling-Tools/Stirling-PDF",
-          "stargazerCount": 99049,
-          "pushedAt": "2026-12-17T03:59:57Z",
+          "stargazerCount": 99144,
+          "pushedAt": "2026-12-18T20:02:09Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3638,8 +3636,8 @@
           "why_id": "Alat pemantau uptime server mandiri lengkap dengan halaman status publik dan notifikasi instan ke Telegram/Discord.",
           "nameWithOwner": "louislam/uptime-kuma",
           "url": "https://github.com/louislam/uptime-kuma",
-          "stargazerCount": 95647,
-          "pushedAt": "2026-12-17T00:04:30Z",
+          "stargazerCount": 95697,
+          "pushedAt": "2026-12-18T07:27:35Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "JavaScript"
@@ -3658,8 +3656,8 @@
           "why_id": "Mesin RAG open-source terdepan untuk membangun asisten CS pintar dan basis pengetahuan akurat dari dokumen bisnis yang kompleks.",
           "nameWithOwner": "infiniflow/ragflow",
           "url": "https://github.com/infiniflow/ragflow",
-          "stargazerCount": 95632,
-          "pushedAt": "2026-12-17T06:40:54Z",
+          "stargazerCount": 95676,
+          "pushedAt": "2026-12-18T13:07:52Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -3678,8 +3676,8 @@
           "why_id": "Mengubah PDF rumit, tabel keuangan, dan dokumen Office menjadi format Markdown/JSON bersih yang siap diproses oleh agen AI.",
           "nameWithOwner": "opendatalab/MinerU",
           "url": "https://github.com/opendatalab/MinerU",
-          "stargazerCount": 85318,
-          "pushedAt": "2026-12-17T06:26:39Z",
+          "stargazerCount": 85402,
+          "pushedAt": "2026-12-18T18:21:29Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3698,8 +3696,8 @@
           "why_id": "Alat penetration testing berbasis AI untuk menemukan dan memperbaiki celah keamanan aplikasi sebelum rilis ke publik.",
           "nameWithOwner": "usestrix/strix",
           "url": "https://github.com/usestrix/strix",
-          "stargazerCount": 80792,
-          "pushedAt": "2026-12-16T16:19:53Z",
+          "stargazerCount": 81006,
+          "pushedAt": "2026-12-18T16:41:40Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3718,7 +3716,7 @@
           "why_id": "Ruang kerja kolaboratif pengganti Notion untuk menyimpan SOP perusahaan, catatan produk, dan database proyek dengan kendali data penuh.",
           "nameWithOwner": "AppFlowy-IO/AppFlowy",
           "url": "https://github.com/AppFlowy-IO/AppFlowy",
-          "stargazerCount": 80577,
+          "stargazerCount": 80626,
           "pushedAt": "2026-12-11T08:25:22Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3738,8 +3736,8 @@
           "why_id": "Server kompatibel Bitwarden berbasis Rust yang sangat hemat RAM untuk menyimpan seluruh password bisnis, API key, dan kode 2FA secara aman.",
           "nameWithOwner": "dani-garcia/vaultwarden",
           "url": "https://github.com/dani-garcia/vaultwarden",
-          "stargazerCount": 72771,
-          "pushedAt": "2026-12-13T17:19:43Z",
+          "stargazerCount": 72843,
+          "pushedAt": "2026-12-18T19:38:13Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -3758,8 +3756,8 @@
           "why_id": "Mengubah VPS $5 menjadi pengganti Vercel/Heroku/Netlify lengkap dengan auto-deploy Git, SSL gratis, dan instalasi DB 1-klik.",
           "nameWithOwner": "coollabsio/coolify",
           "url": "https://github.com/coollabsio/coolify",
-          "stargazerCount": 68394,
-          "pushedAt": "2026-12-16T22:46:58Z",
+          "stargazerCount": 68445,
+          "pushedAt": "2026-12-18T15:51:09Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "PHP"
@@ -3778,8 +3776,8 @@
           "why_id": "Mengubah database SQL apa pun menjadi tampilan spreadsheet pintar seperti Airtable lengkap dengan REST API otomatis.",
           "nameWithOwner": "nocodb/nocodb",
           "url": "https://github.com/nocodb/nocodb",
-          "stargazerCount": 65749,
-          "pushedAt": "2026-12-17T05:49:28Z",
+          "stargazerCount": 65755,
+          "pushedAt": "2026-12-18T07:23:24Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3798,8 +3796,8 @@
           "why_id": "Platform manajemen proyek modern untuk mengelola siklus rilis, backlog fitur, dan dokumentasi produk.",
           "nameWithOwner": "makeplane/plane",
           "url": "https://github.com/makeplane/plane",
-          "stargazerCount": 64335,
-          "pushedAt": "2026-12-17T07:35:31Z",
+          "stargazerCount": 64406,
+          "pushedAt": "2026-12-18T20:23:30Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3818,8 +3816,8 @@
           "why_id": "Suite aplikasi bisnis open-source terlengkap (akuntansi, inventaris gudang, kasir POS, e-commerce) untuk bisnis fisik maupun digital.",
           "nameWithOwner": "odoo/odoo",
           "url": "https://github.com/odoo/odoo",
-          "stargazerCount": 56540,
-          "pushedAt": "2026-12-17T07:31:15Z",
+          "stargazerCount": 56566,
+          "pushedAt": "2026-12-18T19:59:34Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3838,8 +3836,8 @@
           "why_id": "Pentester AI untuk aplikasi web dan API yang menganalisis source code serta menguji vektor serangan secara otomatis.",
           "nameWithOwner": "KeygraphHQ/shannon",
           "url": "https://github.com/KeygraphHQ/shannon",
-          "stargazerCount": 54674,
-          "pushedAt": "2026-12-02T09:11:25Z",
+          "stargazerCount": 54824,
+          "pushedAt": "2026-12-18T19:57:16Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -3858,8 +3856,8 @@
           "why_id": "Terhubung langsung ke database aplikasi untuk membuat dashboard grafik omzet (MRR), retensi pelanggan, dan laporan bisnis dalam hitungan menit.",
           "nameWithOwner": "metabase/metabase",
           "url": "https://github.com/metabase/metabase",
-          "stargazerCount": 50978,
-          "pushedAt": "2026-12-17T07:35:39Z",
+          "stargazerCount": 50999,
+          "pushedAt": "2026-12-18T20:22:43Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Clojure"
@@ -3878,8 +3876,8 @@
           "why_id": "Memindai dengan OCR, mengindeks, dan mengarsipkan seluruh bukti pengeluaran, invoice vendor, serta dokumen pajak secara otomatis.",
           "nameWithOwner": "paperless-ngx/paperless-ngx",
           "url": "https://github.com/paperless-ngx/paperless-ngx",
-          "stargazerCount": 49389,
-          "pushedAt": "2026-12-17T07:43:05Z",
+          "stargazerCount": 49441,
+          "pushedAt": "2026-12-18T17:53:09Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -3898,8 +3896,8 @@
           "why_id": "Orkestrator pembayaran open-source yang menyatukan berbagai payment gateway di balik satu API dengan fitur auto-failover jika satu gateway gangguan.",
           "nameWithOwner": "juspay/hyperswitch",
           "url": "https://github.com/juspay/hyperswitch",
-          "stargazerCount": 46930,
-          "pushedAt": "2026-12-17T07:43:00Z",
+          "stargazerCount": 47053,
+          "pushedAt": "2026-12-18T20:27:08Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -3918,8 +3916,8 @@
           "why_id": "Platform keamanan ofensif mandiri berbasis multi-agen yang menguji endpoint nyata dan menyertakan bukti transaksi HTTP yang bisa direproduksi pada setiap temuan celah.",
           "nameWithOwner": "BaaRai/ARTEX",
           "url": "https://github.com/BaaRai/ARTEX",
-          "stargazerCount": 44375,
-          "pushedAt": "2026-12-17T04:30:35Z",
+          "stargazerCount": 46039,
+          "pushedAt": "2026-12-18T17:22:24Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -3931,6 +3929,26 @@
           "category_en": "7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics"
         },
         {
+          "repo": "chatwoot/chatwoot",
+          "role_en": "Omni-Channel Customer Support",
+          "role_id": "Helpdesk Omnichannel (Live Chat, WA, IG, Email)",
+          "why_en": "Open-source Intercom/Zendesk replacement unifying website live chat, email, WhatsApp, Instagram, and Telegram inboxes.",
+          "why_id": "Alternatif Intercom/Zendesk yang menyatukan kotak masuk live chat website, WhatsApp, Instagram, Telegram, dan Email.",
+          "nameWithOwner": "chatwoot/chatwoot",
+          "url": "https://github.com/chatwoot/chatwoot",
+          "stargazerCount": 41638,
+          "pushedAt": "2026-12-18T16:03:26Z",
+          "isArchived": false,
+          "primaryLanguage": {
+            "name": "Ruby"
+          },
+          "licenseInfo": {
+            "spdxId": "NOASSERTION"
+          },
+          "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+          "category_en": "7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics"
+        },
+        {
           "repo": "PostHog/posthog",
           "role_en": "All-in-One Product Analytics OS",
           "role_id": "Product OS: Analitik, Session Replay & A/B Test",
@@ -3938,7 +3956,7 @@
           "why_id": "Platform analitik produk lengkap: rekaman layar sesi user, analisis funnel konversi, feature flags, dan A/B testing.",
           "nameWithOwner": "PostHog/posthog",
           "url": "https://github.com/PostHog/posthog",
-          "stargazerCount": 41601,
+          "stargazerCount": 41632,
           "pushedAt": "2026-12-15T15:35:05Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -3951,26 +3969,6 @@
           "category_en": "7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics"
         },
         {
-          "repo": "chatwoot/chatwoot",
-          "role_en": "Omni-Channel Customer Support",
-          "role_id": "Helpdesk Omnichannel (Live Chat, WA, IG, Email)",
-          "why_en": "Open-source Intercom/Zendesk replacement unifying website live chat, email, WhatsApp, Instagram, and Telegram inboxes.",
-          "why_id": "Alternatif Intercom/Zendesk yang menyatukan kotak masuk live chat website, WhatsApp, Instagram, Telegram, dan Email.",
-          "nameWithOwner": "chatwoot/chatwoot",
-          "url": "https://github.com/chatwoot/chatwoot",
-          "stargazerCount": 41571,
-          "pushedAt": "2026-12-17T07:45:04Z",
-          "isArchived": false,
-          "primaryLanguage": {
-            "name": "Ruby"
-          },
-          "licenseInfo": {
-            "spdxId": "NOASSERTION"
-          },
-          "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
-          "category_en": "7. Downstream & Back-Office: Self-Hosted PaaS, Automation, Pentesting, Billing & Analytics"
-        },
-        {
           "repo": "ToolJet/ToolJet",
           "role_en": "Prompt-to-Admin-Panel Builder (Retool)",
           "role_id": "Pembuat Dashboard Admin Internal (Pengganti Retool)",
@@ -3978,8 +3976,8 @@
           "why_id": "Bangun panel admin internal untuk operasional back-office dan manajemen user secara visual atau langsung dari perintah agen coding via MCP.",
           "nameWithOwner": "ToolJet/ToolJet",
           "url": "https://github.com/ToolJet/ToolJet",
-          "stargazerCount": 41390,
-          "pushedAt": "2026-12-17T07:39:36Z",
+          "stargazerCount": 41396,
+          "pushedAt": "2026-12-18T15:44:00Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "HTML"
@@ -3998,8 +3996,8 @@
           "why_id": "Pengganti Google Analytics yang sangat ringan, bebas banner cookie, dan menampilkan trafik serta konversi dalam satu layar.",
           "nameWithOwner": "umami-software/umami",
           "url": "https://github.com/umami-software/umami",
-          "stargazerCount": 40862,
-          "pushedAt": "2026-12-17T05:34:46Z",
+          "stargazerCount": 40888,
+          "pushedAt": "2026-12-18T20:28:04Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4018,8 +4016,8 @@
           "why_id": "PaaS open-source yang sangat ringan berbasis Docker dan Traefik lengkap dengan fitur backup database otomatis.",
           "nameWithOwner": "Dokploy/dokploy",
           "url": "https://github.com/Dokploy/dokploy",
-          "stargazerCount": 39104,
-          "pushedAt": "2026-12-17T04:07:52Z",
+          "stargazerCount": 39127,
+          "pushedAt": "2026-12-18T20:11:35Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4038,8 +4036,8 @@
           "why_id": "Platform observabilitas untuk melacak eksekusi agen AI, mengevaluasi kualitas jawaban, dan memantau biaya token per pelanggan secara detail.",
           "nameWithOwner": "langfuse/langfuse",
           "url": "https://github.com/langfuse/langfuse",
-          "stargazerCount": 38731,
-          "pushedAt": "2026-12-17T07:46:59Z",
+          "stargazerCount": 38804,
+          "pushedAt": "2026-12-18T19:59:06Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4058,7 +4056,7 @@
           "why_id": "Sistem multi-agen otonom untuk menjalankan pengujian keamanan (pentesting) menyeluruh terhadap infrastruktur dan aplikasi.",
           "nameWithOwner": "vxcontrol/pentagi",
           "url": "https://github.com/vxcontrol/pentagi",
-          "stargazerCount": 36382,
+          "stargazerCount": 36516,
           "pushedAt": "2026-12-08T04:02:16Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4078,8 +4076,8 @@
           "why_id": "Kirim notifikasi instan ke HP-mu hanya dengan satu request HTTP setiap kali ada pembayaran masuk, error server, atau tugas agen selesai.",
           "nameWithOwner": "binwiederhier/ntfy",
           "url": "https://github.com/binwiederhier/ntfy",
-          "stargazerCount": 36148,
-          "pushedAt": "2026-12-16T22:30:33Z",
+          "stargazerCount": 36180,
+          "pushedAt": "2026-12-18T18:50:17Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -4098,8 +4096,8 @@
           "why_id": "Platform open-source untuk mengelola, merotasi, dan mengamankan seluruh file .env serta API key lintas server dan agen AI.",
           "nameWithOwner": "Infisical/infisical",
           "url": "https://github.com/Infisical/infisical",
-          "stargazerCount": 34223,
-          "pushedAt": "2026-12-17T07:52:01Z",
+          "stargazerCount": 34277,
+          "pushedAt": "2026-12-18T20:24:10Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4118,7 +4116,7 @@
           "why_id": "Aplikasi 1-binary khusus agen AI untuk membaca, mengedit, dan membuat laporan klien berformat .docx, .xlsx, dan .pptx secara otomatis.",
           "nameWithOwner": "iOfficeAI/OfficeCLI",
           "url": "https://github.com/iOfficeAI/OfficeCLI",
-          "stargazerCount": 34104,
+          "stargazerCount": 34147,
           "pushedAt": "2026-12-14T16:30:11Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4138,8 +4136,8 @@
           "why_id": "Aplikasi manajemen 100+ jenis database (Postgres, SQLite, MySQL, Redis) berukuran hanya 25 MB yang dilengkapi asisten AI dan server MCP.",
           "nameWithOwner": "t8y2/dbx",
           "url": "https://github.com/t8y2/dbx",
-          "stargazerCount": 33695,
-          "pushedAt": "2026-12-17T06:52:42Z",
+          "stargazerCount": 33919,
+          "pushedAt": "2026-12-18T18:20:46Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -4158,8 +4156,8 @@
           "why_id": "Asisten pencatat dan perangkum rapat AI yang berjalan lokal (alternatif gratis Fireflies/Otter.ai) dengan privasi terjaga.",
           "nameWithOwner": "Zackriya-Solutions/meetily",
           "url": "https://github.com/Zackriya-Solutions/meetily",
-          "stargazerCount": 33542,
-          "pushedAt": "2026-12-08T09:38:20Z",
+          "stargazerCount": 33566,
+          "pushedAt": "2026-12-17T16:13:48Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -4178,8 +4176,8 @@
           "why_id": "Alat resmi dari NVIDIA untuk memindai skill agen pihak ketiga dari bahaya pencurian data (exfiltration), backdoor, dan prompt injection sebelum dipasang.",
           "nameWithOwner": "NVIDIA/SkillSpector",
           "url": "https://github.com/NVIDIA/SkillSpector",
-          "stargazerCount": 29910,
-          "pushedAt": "2026-12-16T23:55:16Z",
+          "stargazerCount": 30004,
+          "pushedAt": "2026-12-18T19:04:22Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -4198,8 +4196,8 @@
           "why_id": "Alat monitoring server super ringan untuk memantau pemakaian CPU, RAM, disk, dan tiap kontainer Docker di VPS $5 lengkap dengan histori grafik.",
           "nameWithOwner": "henrygd/beszel",
           "url": "https://github.com/henrygd/beszel",
-          "stargazerCount": 28192,
-          "pushedAt": "2026-12-16T19:47:02Z",
+          "stargazerCount": 28220,
+          "pushedAt": "2026-12-18T15:54:04Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -4218,8 +4216,8 @@
           "why_id": "Alternatif Zapier berlisensi MIT yang sangat ramah pengguna, di mana ratusan konektor aplikasinya langsung bisa dipakai sebagai MCP oleh agen AI.",
           "nameWithOwner": "activepieces/activepieces",
           "url": "https://github.com/activepieces/activepieces",
-          "stargazerCount": 26151,
-          "pushedAt": "2026-12-17T07:48:11Z",
+          "stargazerCount": 26177,
+          "pushedAt": "2026-12-18T20:14:58Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4238,8 +4236,8 @@
           "why_id": "Reverse proxy berbasis tunnel WireGuard dengan SSO, kontrol akses, dan TLS otomatis untuk mengekspos layanan VPS/homelab secara aman tanpa ketergantungan Cloudflare.",
           "nameWithOwner": "fosrl/pangolin",
           "url": "https://github.com/fosrl/pangolin",
-          "stargazerCount": 24308,
-          "pushedAt": "2026-12-17T01:32:31Z",
+          "stargazerCount": 24327,
+          "pushedAt": "2026-12-18T20:17:32Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4258,8 +4256,8 @@
           "why_id": "Server MCP yang memungkinkan agen coding merancang dan merakit workflow n8n secara otomatis untukmu.",
           "nameWithOwner": "czlonkowski/n8n-mcp",
           "url": "https://github.com/czlonkowski/n8n-mcp",
-          "stargazerCount": 23410,
-          "pushedAt": "2026-12-16T22:31:53Z",
+          "stargazerCount": 23427,
+          "pushedAt": "2026-12-17T13:26:49Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4278,8 +4276,8 @@
           "why_id": "Alternatif Airtable generasi baru di atas PostgreSQL yang sanggup menangani jutaan baris data tanpa lemot lengkap dengan kolom AI.",
           "nameWithOwner": "teableio/teable",
           "url": "https://github.com/teableio/teable",
-          "stargazerCount": 22108,
-          "pushedAt": "2026-12-17T07:45:33Z",
+          "stargazerCount": 22109,
+          "pushedAt": "2026-12-18T07:15:27Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4298,7 +4296,7 @@
           "why_id": "Platform open-source ringan untuk membuat, mengisi, dan menandatangani kontrak digital serta NDA.",
           "nameWithOwner": "docusealco/docuseal",
           "url": "https://github.com/docusealco/docuseal",
-          "stargazerCount": 19354,
+          "stargazerCount": 19365,
           "pushedAt": "2026-12-14T09:12:15Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4318,8 +4316,8 @@
           "why_id": "Mengubah script Python, TypeScript, Go, atau Bash biasa menjadi workflow terjadwal, webhook, dan aplikasi internal dengan sangat cepat.",
           "nameWithOwner": "windmill-labs/windmill",
           "url": "https://github.com/windmill-labs/windmill",
-          "stargazerCount": 19130,
-          "pushedAt": "2026-12-17T07:42:27Z",
+          "stargazerCount": 19149,
+          "pushedAt": "2026-12-18T18:28:33Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Rust"
@@ -4338,7 +4336,7 @@
           "why_id": "Platform email bisnis dengan domain sendiri yang berjalan 100% gratis di atas Cloudflare Workers—menghemat biaya langganan Google Workspace.",
           "nameWithOwner": "maillab/cloud-mail",
           "url": "https://github.com/maillab/cloud-mail",
-          "stargazerCount": 17010,
+          "stargazerCount": 17054,
           "pushedAt": "2026-12-10T04:42:06Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4358,8 +4356,8 @@
           "why_id": "Menjalankan proses background job dan eksekusi agen AI berdurasi panjang secara andal tanpa terkena batas waktu (timeout) serverless.",
           "nameWithOwner": "triggerdotdev/trigger.dev",
           "url": "https://github.com/triggerdotdev/trigger.dev",
-          "stargazerCount": 16968,
-          "pushedAt": "2026-12-16T17:42:13Z",
+          "stargazerCount": 16979,
+          "pushedAt": "2026-12-18T11:03:12Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4378,8 +4376,8 @@
           "why_id": "Alternatif DocuSign berbasis Next.js yang mendukung branding kustom dan integrasi webhook.",
           "nameWithOwner": "documenso/documenso",
           "url": "https://github.com/documenso/documenso",
-          "stargazerCount": 16125,
-          "pushedAt": "2026-12-17T05:09:55Z",
+          "stargazerCount": 16138,
+          "pushedAt": "2026-12-18T12:24:02Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4398,8 +4396,8 @@
           "why_id": "Platform deployment open-source lengkap dengan CI/CD bawaan, routing domain, dan SSL otomatis yang bisa dikendalikan dari CLI, dashboard web, maupun aplikasi desktop.",
           "nameWithOwner": "oblien/openship",
           "url": "https://github.com/oblien/openship",
-          "stargazerCount": 15590,
-          "pushedAt": "2026-12-17T04:44:43Z",
+          "stargazerCount": 15600,
+          "pushedAt": "2026-12-18T16:37:50Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4418,7 +4416,7 @@
           "why_id": "Pengganti modern Google Analytics yang ramah privasi dengan pelacakan trafik bebas cookie, funnel konversi, dan insight pengguna dalam antarmuka self-hosted yang bersih.",
           "nameWithOwner": "rybbit-io/rybbit",
           "url": "https://github.com/rybbit-io/rybbit",
-          "stargazerCount": 13497,
+          "stargazerCount": 13503,
           "pushedAt": "2026-12-04T00:45:26Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4438,8 +4436,8 @@
           "why_id": "Platform survei mikro di dalam aplikasi untuk mengukur Product-Market Fit (PMF) dan alasan user berhenti berlangganan.",
           "nameWithOwner": "formbricks/formbricks",
           "url": "https://github.com/formbricks/formbricks",
-          "stargazerCount": 13404,
-          "pushedAt": "2026-12-17T07:22:57Z",
+          "stargazerCount": 13409,
+          "pushedAt": "2026-12-18T18:51:25Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4458,8 +4456,8 @@
           "why_id": "Sistem billing open-source untuk menghitung tagihan berbasis pemakaian (usage-based/sistem kredit token)—sangat krusial untuk bisnis AI SaaS.",
           "nameWithOwner": "getlago/lago",
           "url": "https://github.com/getlago/lago",
-          "stargazerCount": 10999,
-          "pushedAt": "2026-12-17T07:26:52Z",
+          "stargazerCount": 11008,
+          "pushedAt": "2026-12-18T18:48:05Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -4478,8 +4476,8 @@
           "why_id": "Sistem pembuatan invoice, penawaran harga, pelacakan pengeluaran, dan portal pembayaran klien untuk agensi solo.",
           "nameWithOwner": "invoiceninja/invoiceninja",
           "url": "https://github.com/invoiceninja/invoiceninja",
-          "stargazerCount": 10731,
-          "pushedAt": "2026-12-17T02:46:01Z",
+          "stargazerCount": 10747,
+          "pushedAt": "2026-12-18T01:53:42Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "PHP"
@@ -4498,8 +4496,8 @@
           "why_id": "Platform billing & Merchant of Record khusus developer untuk menjual langganan SaaS, usage billing, lisensi, dan akses repo.",
           "nameWithOwner": "polarsource/polar",
           "url": "https://github.com/polarsource/polar",
-          "stargazerCount": 10562,
-          "pushedAt": "2026-12-17T07:23:55Z",
+          "stargazerCount": 10566,
+          "pushedAt": "2026-12-18T19:16:26Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Python"
@@ -4518,8 +4516,8 @@
           "why_id": "Aplikasi akuntansi dan pembukuan open-source (pengganti Xero/QuickBooks/Jurnal) untuk mencatat arus kas, pengeluaran, dan laporan laba-rugi.",
           "nameWithOwner": "akaunting/akaunting",
           "url": "https://github.com/akaunting/akaunting",
-          "stargazerCount": 10386,
-          "pushedAt": "2026-12-16T13:23:45Z",
+          "stargazerCount": 10392,
+          "pushedAt": "2026-12-18T15:57:20Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "PHP"
@@ -4538,8 +4536,8 @@
           "why_id": "Platform halaman status publik, manajemen insiden, dan pemantau kecepatan respon API lintas negara.",
           "nameWithOwner": "openstatusHQ/openstatus",
           "url": "https://github.com/openstatusHQ/openstatus",
-          "stargazerCount": 9317,
-          "pushedAt": "2026-12-16T23:18:39Z",
+          "stargazerCount": 9322,
+          "pushedAt": "2026-12-18T20:09:17Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4558,8 +4556,8 @@
           "why_id": "Aplikasi pencatat jam kerja proyek (pengganti Toggl/Harvest) untuk konsultan dan solo agency yang menagih klien berdasarkan jam kerja.",
           "nameWithOwner": "solidtime-io/solidtime",
           "url": "https://github.com/solidtime-io/solidtime",
-          "stargazerCount": 9184,
-          "pushedAt": "2026-12-17T03:33:55Z",
+          "stargazerCount": 9186,
+          "pushedAt": "2026-12-17T22:37:44Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "PHP"
@@ -4578,7 +4576,7 @@
           "why_id": "Aplikasi pelacak langganan bulanan/tahunan yang mengingatkanmu sebelum tagihan SaaS, server, atau domain diperpanjang otomatis.",
           "nameWithOwner": "ellite/Wallos",
           "url": "https://github.com/ellite/Wallos",
-          "stargazerCount": 9004,
+          "stargazerCount": 9014,
           "pushedAt": "2026-12-16T01:31:23Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4598,8 +4596,8 @@
           "why_id": "Prosesor pembayaran Bitcoin & Lightning mandiri berlisensi MIT tanpa perantara dan potongan fee—cocok untuk menjual produk digital dan SaaS lintas negara.",
           "nameWithOwner": "btcpayserver/btcpayserver",
           "url": "https://github.com/btcpayserver/btcpayserver",
-          "stargazerCount": 7977,
-          "pushedAt": "2026-12-17T07:24:02Z",
+          "stargazerCount": 7982,
+          "pushedAt": "2026-12-17T14:09:05Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "C#"
@@ -4618,8 +4616,8 @@
           "why_id": "Alternatif Help Scout dan Zendesk yang sangat ringan dan hemat RAM untuk mengelola tiket email dukungan pelanggan di VPS murah.",
           "nameWithOwner": "freescout-help-desk/freescout",
           "url": "https://github.com/freescout-help-desk/freescout",
-          "stargazerCount": 4723,
-          "pushedAt": "2026-12-17T06:55:43Z",
+          "stargazerCount": 4733,
+          "pushedAt": "2026-12-18T11:45:28Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "PHP"
@@ -4638,8 +4636,8 @@
           "why_id": "Papan voting fitur publik agar pelanggan bisa mengusulkan dan memilih fitur yang paling mereka butuhkan.",
           "nameWithOwner": "getfider/fider",
           "url": "https://github.com/getfider/fider",
-          "stargazerCount": 4685,
-          "pushedAt": "2026-12-14T14:02:02Z",
+          "stargazerCount": 4689,
+          "pushedAt": "2026-12-18T16:34:08Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "Go"
@@ -4658,7 +4656,7 @@
           "why_id": "API manajemen lisensi software open-source untuk memvalidasi serial key dan pembaruan jika kamu menjual aplikasi desktop, plugin, atau CLI.",
           "nameWithOwner": "keygen-sh/keygen-api",
           "url": "https://github.com/keygen-sh/keygen-api",
-          "stargazerCount": 1659,
+          "stargazerCount": 1663,
           "pushedAt": "2026-12-15T17:37:16Z",
           "isArchived": false,
           "primaryLanguage": {
@@ -4699,7 +4697,7 @@
           "nameWithOwner": "ardianryan/qbiz-qrisdinamis",
           "url": "https://github.com/ardianryan/qbiz-qrisdinamis",
           "stargazerCount": 16,
-          "pushedAt": "2026-12-14T00:12:14Z",
+          "pushedAt": "2026-12-18T10:48:59Z",
           "isArchived": false,
           "primaryLanguage": {
             "name": "TypeScript"
@@ -4743,7 +4741,7 @@
       "replacement": "Evil0ctal/Douyin_TikTok_Download_API, Panniantong/Agent-Reach",
       "nameWithOwner": "NanmiCoder/MediaCrawler",
       "url": "https://github.com/NanmiCoder/MediaCrawler",
-      "stargazerCount": 71917,
+      "stargazerCount": 71889,
       "pushedAt": "2026-12-08T10:03:09Z",
       "isArchived": true,
       "primaryLanguage": null,
@@ -4760,7 +4758,7 @@
       "replacement": "anomalyco/opencode, anthropics/claude-code, openai/codex",
       "nameWithOwner": "Aider-AI/aider",
       "url": "https://github.com/Aider-AI/aider",
-      "stargazerCount": 50493,
+      "stargazerCount": 50521,
       "pushedAt": "2026-05-22T14:02:20Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4781,7 +4779,7 @@
       "replacement": "NanmiCoder/cc-haha, stablyai/orca, anywhere-labs/dsh-desktop",
       "nameWithOwner": "iOfficeAI/AionUi",
       "url": "https://github.com/iOfficeAI/AionUi",
-      "stargazerCount": 34894,
+      "stargazerCount": 34922,
       "pushedAt": "2026-11-05T05:31:20Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4802,7 +4800,7 @@
       "replacement": "wasp-lang/open-saas, ixartz/SaaS-Boilerplate",
       "nameWithOwner": "nextjs/saas-starter",
       "url": "https://github.com/nextjs/saas-starter",
-      "stargazerCount": 16298,
+      "stargazerCount": 16300,
       "pushedAt": "2025-12-11T22:35:37Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4822,7 +4820,7 @@
       "why_id": "Skill khusus untuk Claude Code, Cursor, dan Codex guna mencegah desain UI yang terlihat buatan bot.",
       "nameWithOwner": "Nutlope/hallmark",
       "url": "https://github.com/Nutlope/hallmark",
-      "stargazerCount": 70915,
+      "stargazerCount": 71286,
       "pushedAt": "2026-11-11T11:56:16Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4842,7 +4840,7 @@
       "why_id": "Mengubah tangkapan layar referensi menjadi kode HTML/Tailwind/React/Vue yang bersih dalam hitungan detik.",
       "nameWithOwner": "abi/screenshot-to-code",
       "url": "https://github.com/abi/screenshot-to-code",
-      "stargazerCount": 81822,
+      "stargazerCount": 81843,
       "pushedAt": "2026-11-15T15:07:36Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4863,7 +4861,7 @@
       "replacement": "trailbaseio/trailbase, supabase/supabase",
       "nameWithOwner": "pocketbase/pocketbase",
       "url": "https://github.com/pocketbase/pocketbase",
-      "stargazerCount": 61537,
+      "stargazerCount": 61541,
       "pushedAt": "2026-10-26T18:07:11Z",
       "isArchived": true,
       "primaryLanguage": {
@@ -4883,7 +4881,7 @@
       "why_id": "Menghasilkan narasi suara multibahasa yang sangat natural, desain karakter suara, dan kloning suara instan tanpa biaya berlangganan.",
       "nameWithOwner": "OpenBMB/VoxCPM",
       "url": "https://github.com/OpenBMB/VoxCPM",
-      "stargazerCount": 44219,
+      "stargazerCount": 44285,
       "pushedAt": "2026-11-09T07:36:59Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4904,7 +4902,7 @@
       "replacement": "nexu-io/openmotion, heygen-com/hyperframes, jub0t/Concat",
       "nameWithOwner": "browser-use/video-use",
       "url": "https://github.com/browser-use/video-use",
-      "stargazerCount": 32455,
+      "stargazerCount": 32524,
       "pushedAt": "2026-10-08T22:17:01Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4925,7 +4923,7 @@
       "replacement": "googleads/google-ads-mcp, pipeboard-co/meta-ads-mcp, kLOsk/adloop, Ryze-AI-Adgent/marketing-engineering-skills",
       "nameWithOwner": "irinabuht12-oss/google-ads-meta-ads-mcp",
       "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
-      "stargazerCount": 9375,
+      "stargazerCount": 9547,
       "pushedAt": "2026-10-27T08:57:57Z",
       "isArchived": false,
       "primaryLanguage": null,
@@ -4943,7 +4941,7 @@
       "why_id": "Alternatif Calendly open-source untuk penjadwalan sales call, konsultasi berbayar, atau sesi onboarding pelanggan.",
       "nameWithOwner": "calcom/cal.diy",
       "url": "https://github.com/calcom/cal.diy",
-      "stargazerCount": 50913,
+      "stargazerCount": 50939,
       "pushedAt": "2026-11-13T19:35:07Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -4964,7 +4962,7 @@
       "replacement": "useplunk/plunk, mautic/mautic, Notifuse/notifuse",
       "nameWithOwner": "dittofeed/dittofeed",
       "url": "https://github.com/dittofeed/dittofeed",
-      "stargazerCount": 3117,
+      "stargazerCount": 3119,
       "pushedAt": "2026-10-12T20:18:37Z",
       "isArchived": false,
       "primaryLanguage": {
@@ -5005,7 +5003,7 @@
       "replacement": "invoiceninja/invoiceninja, akaunting/akaunting",
       "nameWithOwner": "crater-invoice-inc/crater",
       "url": "https://github.com/crater-invoice-inc/crater",
-      "stargazerCount": 8362,
+      "stargazerCount": 8363,
       "pushedAt": "2024-08-10T09:32:07Z",
       "isArchived": false,
       "primaryLanguage": {
